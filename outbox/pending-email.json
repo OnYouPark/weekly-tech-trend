@@ -1,54 +1,54 @@
 {
-  "date": "2026-11-30",
-  "slug": "2026-11-30-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-11-30",
+  "date": "2026-12-01",
+  "slug": "2026-12-01-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-01",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-11-25 발행 SPS 2026 개막 발표의 후속",
-      "headline": "SPS 2026 폐막, 출품 1,213개사(전년 1,175개사)…산업 AI '파일럿에서 실적용으로' 평가",
-      "source_label": "Mesago, 2026-11-26",
-      "source_url": "https://sps.mesago.com/nuernberg/de/presse/pressemeldungen/sps-pressemeldungen/Schlussmeldung_2026.html",
-      "detail": "주최 측은 CRA 대응·산업 통신·IT/OT 통합을 AI와 함께 핵심 주제로 꼽았다. 전문 방문객은 약 5만 5,000명으로 전년(5만 5,938명)과 비슷했다.",
+      "field_note": "2026-11-24 발행 EcoStruxure Automation Expert 신규 릴리스의 후속",
+      "headline": "슈나이더·네슬레, 소프트웨어 정의 공조 제어로 AHU당 에너지 최대 50% 절감",
+      "source_label": "Schneider Electric(EuropaWire), 2026-11-30",
+      "source_url": "https://news.europawire.eu/schneider-electric-and-nestle-develop-scalable-ahu-controls-after-swiss-pilot-delivers-up-to-50-energy-savings/2026/11/30/12/00/04/190344/",
+      "detail": "AHU 본체와 기존 제어기는 그대로 두고 제어 로직만 바꿔 투자회수 2년 미만을 냈고, 네슬레 300개 이상 공장에 단계 적용한다. 절감률은 개별 AHU 기준 최대값이다.",
       "certainty": "[공식 발표]",
-      "sl_label": "변곡점",
-      "sl_text": "AI 도입 속도를 데이터 표준·보안 대응이 좌우하게 돼, 2027년 설비 사양서의 OPC UA 데이터 접근·IEC 62443 보안 요건을 필수 항목으로 올릴 시점이다."
+      "sl_label": "기회",
+      "sl_text": "도장 부스·클린룸 공조 절감을 설비 교체가 아닌 제어 개선 과제로 짤 근거다. 국내 고온다습 기후에서는 AHU 1–2대 실측으로 절감률부터 확인해야 한다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-11-25 발행 휴머노이드 공장 실증 흐름의 후속",
-      "headline": "볼보, 겐트 공장서 헥사곤 AEON 휴머노이드 실작업 훈련 착수…2027년 중반 실생산 투입 목표",
-      "source_label": "Volvo Cars(Cision), 2026-11-26",
-      "source_url": "https://news.cision.com/volvo-cars-global/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing,c4429415",
-      "detail": "첫 과제는 기존 라인을 둔 채 부품을 전용 지그 2종에 정밀 배치하는 작업이고, 가반하중은 10 kg이다. 2027년 상반기 공장 파일럿을 거쳐 실생산에 투입한다.",
+      "field_note": "",
+      "headline": "중국, 다리형 로봇·고토크 관절(200 N·m 초과)·전용 SW 수출허가제…12월 29일 시행",
+      "source_label": "상무부·해관총서(신화망), 2026-11-30",
+      "source_url": "http://www.xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+      "detail": "보행 로봇은 중량 80 kg·작동 온도 55℃·무선 통신 등 7개 기준 중 하나만 넘어도 허가 대상이고, 로봇 OS·학습 시스템 등 소프트웨어·기술은 모든 다리형 로봇용이 대상이다.",
       "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "첫 과제와 일정이 공개돼, 램프 하우징·렌즈의 지그 투입 공정을 같은 조건(라인 무개조·10 kg 이하)의 2027년 파일럿 후보로 비교할 기준이 생겼다."
+      "sl_label": "리스크",
+      "sl_text": "중국산 점검 로봇·휴머노이드 SW에 허가 리드타임과 통관 보류 변수가 붙어, 조달 계약에 허가 불발 시 책임·납기 조항과 대체 공급선을 넣어야 한다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-11-09 발행 주간 종합 '설비 제조사 AI 에이전트' 흐름의 후속",
-      "headline": "아마다·히타치, 고객 공장 데이터로 AI 에이전트 PoC 효과 확인…V-factory 연결 1만 대 기반 서비스화",
-      "source_label": "MONOist, 2026-11-27",
-      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
-      "detail": "납기 변경 시 생산계획 조정과 고장 원인·대처 절차 제시를 검증했으나 정량 효과는 공개하지 않았다. 다음 단계로 피지컬 AI가 설비·로봇을 제어·실행하는 구조를 만든다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "리스크",
-      "sl_text": "OEM별 에이전트가 자사 설비 데이터만 보면 다브랜드 라인의 재계획은 쪼개지므로, 설비 계약에 가동 데이터 이용권과 MES 연동 API를 명시해야 한다."
+      "field_note": "2026-11-30 발행 주간 종합의 후속",
+      "headline": "히타치, 설계·품질 지식 온톨로지+생성 AI 플랫폼 출시…그룹 실증서 불량 대응 공수 약 50% 감소",
+      "source_label": "히타치제작소, 2026-11-30",
+      "source_url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1130/",
+      "detail": "설계서·BOM·FMEA·불량 기록을 '현상–원인–영향–대책' 관계로 묶어 설계변경·불량의 파급 범위를 추적한다. 문서 검색 시간도 1인당 월 14시간 줄었다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "기회",
+      "sl_text": "FMEA·설계변경·클레임 이력을 관계 구조로 정리하면 변경 영향 검토 공수를 줄일 수 있다. 수치는 그룹 내부 실증값이어서 제품군 1개 파일럿으로 먼저 검증해야 한다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-11-25 발행 IPF Japan 2026 출품 공지 흐름의 후속",
-      "headline": "칸네츠, 성형공장 냉각수 통합관리 SCS 공개…도입 공장 냉각 기인 라인 정지 1년간 0건",
-      "source_label": "PR TIMES(칸네츠), 2026-11-26",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000015.000129736.html",
-      "detail": "수질·수온·유량을 함께 관리해 금형 수관 스케일을 막는 방식으로, 다른 도입 공장은 칠러 20대의 세척 정비를 없앴다. 12월 1–5일 IPF Japan 2026에 출품한다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-11-30 발행 IPF Japan 출품 공지 흐름의 후속",
+      "headline": "IPF Japan 2026 개막 직전 출품 확정…형내압 AI 보정·형내도장 3방식·핫러너 연간 약 40% 절전 주장",
+      "source_label": "プラスチックス・ジャパン・ドットコム, 2026-11-29",
+      "source_url": "https://plastics-japan.com/archives/9619",
+      "detail": "확산접합 3차원 냉각 금형, 스미토모중기계의 형내압 감시 AI 보정, 키스틀러 성형기 연동 실연이 나온다. 기간 내 출품사 신규 보도자료는 없었다.",
+      "certainty": "[업계 분석]",
       "sl_label": "기회",
-      "sl_text": "렌즈·하우징 금형의 냉각 편차를 금형 수정 전에 냉각수 쪽에서 잡을 수 있어, 거점별 칠러 세척 공수와 냉각 기인 정지 건수가 중앙 수처리 투자의 판단 지표가 된다."
+      "sl_text": "외장·램프 주변 사출품의 도장 증설 전에 형내도장·히트앤쿨·무도장 메탈릭을 같은 부품 기준(사이클·불량률·전력)으로 비교할 수 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-11-30-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-01-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
