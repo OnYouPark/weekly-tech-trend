@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-01",
-  "slug": "2026-12-01-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-01",
+  "date": "2026-12-02",
+  "slug": "2026-12-02-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-02",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-11-24 발행 EcoStruxure Automation Expert 신규 릴리스의 후속",
-      "headline": "슈나이더·네슬레, 소프트웨어 정의 공조 제어로 AHU당 에너지 최대 50% 절감",
-      "source_label": "Schneider Electric(EuropaWire), 2026-11-30",
-      "source_url": "https://news.europawire.eu/schneider-electric-and-nestle-develop-scalable-ahu-controls-after-swiss-pilot-delivers-up-to-50-energy-savings/2026/11/30/12/00/04/190344/",
-      "detail": "AHU 본체와 기존 제어기는 그대로 두고 제어 로직만 바꿔 투자회수 2년 미만을 냈고, 네슬레 300개 이상 공장에 단계 적용한다. 절감률은 개별 AHU 기준 최대값이다.",
+      "field_note": "2026-11-30 발행 주간 종합의 후속",
+      "headline": "PTC, PLM 기록을 MCP로 AI 에이전트에 개방…도구 10종 이상",
+      "source_label": "PTC(PR Newswire), 2026-12-01",
+      "source_url": "https://www.prnewswire.com/news-releases/ptc-delivers-new-wave-of-products-and-ai-capabilities-to-transform-how-products-are-designed-built-and-maintained-at-ptc-next-302953675.html",
+      "detail": "기존 권한을 그대로 적용하고 Arena·Codebeamer는 읽기 전용, 변경 승인은 사람이 맡는다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "도장 부스·클린룸 공조 절감을 설비 교체가 아닌 제어 개선 과제로 짤 근거다. 국내 고온다습 기후에서는 AHU 1–2대 실측으로 절감률부터 확인해야 한다."
+      "sl_text": "PLM 교체 없이 파생 품번·설계변경 검토를 시범할 수 있으나 고객 도면 기밀 조항 확인이 먼저다."
     },
     {
       "field": "로보틱스·모빌리티",
       "field_note": "",
-      "headline": "중국, 다리형 로봇·고토크 관절(200 N·m 초과)·전용 SW 수출허가제…12월 29일 시행",
-      "source_label": "상무부·해관총서(신화망), 2026-11-30",
-      "source_url": "http://www.xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
-      "detail": "보행 로봇은 중량 80 kg·작동 온도 55℃·무선 통신 등 7개 기준 중 하나만 넘어도 허가 대상이고, 로봇 OS·학습 시스템 등 소프트웨어·기술은 모든 다리형 로봇용이 대상이다.",
-      "certainty": "[공식 발표]",
-      "sl_label": "리스크",
-      "sl_text": "중국산 점검 로봇·휴머노이드 SW에 허가 리드타임과 통관 보류 변수가 붙어, 조달 계약에 허가 불발 시 책임·납기 조항과 대체 공급선을 넣어야 한다."
+      "headline": "정부, 전기차 생산세액공제 핵심부품까지 확대…부품 국산화율 90% 이상 목표",
+      "source_label": "이투데이, 2026-12-02",
+      "source_url": "https://www.etoday.co.kr/news/view/2655515",
+      "detail": "통합투자세액공제 적용 시설은 빠지며, 현대차는 5년간 8조 5,000억 원 상생 패키지를 내놨다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "기회",
+      "sl_text": "램프의 핵심부품 포함 여부(2027년 1월 시행령)와 설비별 공제 선택이 증설 수익성을 가른다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-11-30 발행 주간 종합의 후속",
-      "headline": "히타치, 설계·품질 지식 온톨로지+생성 AI 플랫폼 출시…그룹 실증서 불량 대응 공수 약 50% 감소",
-      "source_label": "히타치제작소, 2026-11-30",
-      "source_url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1130/",
-      "detail": "설계서·BOM·FMEA·불량 기록을 '현상–원인–영향–대책' 관계로 묶어 설계변경·불량의 파급 범위를 추적한다. 문서 검색 시간도 1인당 월 14시간 줄었다.",
+      "field_note": "",
+      "headline": "덴소·JINGS, 설명서 82건 기반 보전 AI 에이전트 정답률 90% 근접",
+      "source_label": "JINGS(PR TIMES), 2026-12-01",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000025.000138636.html",
+      "detail": "현장 질문·기대답변 세트로 한 건씩 검증했고, 범용 Copilot 검색은 필요 정답률에 못 미쳤다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "FMEA·설계변경·클레임 이력을 관계 구조로 정리하면 변경 영향 검토 공수를 줄일 수 있다. 수치는 그룹 내부 실증값이어서 제품군 1개 파일럿으로 먼저 검증해야 한다."
+      "sl_text": "다국어 매뉴얼이 흩어진 국내외 공장 보전 부서에서 바로 시범할 수 있고, 골든셋 기준이 먼저다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-11-30 발행 IPF Japan 출품 공지 흐름의 후속",
-      "headline": "IPF Japan 2026 개막 직전 출품 확정…형내압 AI 보정·형내도장 3방식·핫러너 연간 약 40% 절전 주장",
-      "source_label": "プラスチックス・ジャパン・ドットコム, 2026-11-29",
-      "source_url": "https://plastics-japan.com/archives/9619",
-      "detail": "확산접합 3차원 냉각 금형, 스미토모중기계의 형내압 감시 AI 보정, 키스틀러 성형기 연동 실연이 나온다. 기간 내 출품사 신규 보도자료는 없었다.",
-      "certainty": "[업계 분석]",
-      "sl_label": "기회",
-      "sl_text": "외장·램프 주변 사출품의 도장 증설 전에 형내도장·히트앤쿨·무도장 메탈릭을 같은 부품 기준(사이클·불량률·전력)으로 비교할 수 있다."
+      "field_note": "2026-12-01 발행 IPF Japan 출품 정리의 후속",
+      "headline": "IPF Japan 2026 개막 첫날 5,151명 방문…해외 비중 19.6%",
+      "source_label": "IPF Japan 사무국, 2026-12-01",
+      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261201.pdf",
+      "detail": "전회(2023년) 5일 합계 해외 비중 10.6%보다 높지만, 출품사 신규 실측치는 아직 없다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "리스크",
+      "sl_text": "형내도장·AI 보정·재생재 성형은 아직 공지 수치뿐이라 사양 반영 전 실연 조건을 받아야 한다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-01-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-02-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
