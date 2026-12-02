@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-02",
-  "slug": "2026-12-02-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-02",
+  "date": "2026-12-03",
+  "slug": "2026-12-03-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-03",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-11-30 발행 주간 종합의 후속",
-      "headline": "PTC, PLM 기록을 MCP로 AI 에이전트에 개방…도구 10종 이상",
-      "source_label": "PTC(PR Newswire), 2026-12-01",
-      "source_url": "https://www.prnewswire.com/news-releases/ptc-delivers-new-wave-of-products-and-ai-capabilities-to-transform-how-products-are-designed-built-and-maintained-at-ptc-next-302953675.html",
-      "detail": "기존 권한을 그대로 적용하고 Arena·Codebeamer는 읽기 전용, 변경 승인은 사람이 맡는다.",
+      "field_note": "2026-11-18 발행 Rockwell·NVIDIA 엣지 AI 건의 후속",
+      "headline": "NVIDIA, GTC DC서 현장 사례 공개…위스트론 품질 해석 15시간→수 초",
+      "source_label": "NVIDIA Blog, 2026-12-01",
+      "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "detail": "코닝은 Cosmos 합성 결함 데이터와 Jetson 엣지 추론으로 광케이블 부품 검사를 개선 중이다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "PLM 교체 없이 파생 품번·설계변경 검토를 시범할 수 있으나 고객 도면 기밀 조항 확인이 먼저다."
+      "sl_text": "NG 판정분만 엣지 AI로 재판정하면 램프 외관검사 과검출을 검사기 교체 없이 줄일 수 있다."
     },
     {
       "field": "로보틱스·모빌리티",
       "field_note": "",
-      "headline": "정부, 전기차 생산세액공제 핵심부품까지 확대…부품 국산화율 90% 이상 목표",
-      "source_label": "이투데이, 2026-12-02",
-      "source_url": "https://www.etoday.co.kr/news/view/2655515",
-      "detail": "통합투자세액공제 적용 시설은 빠지며, 현대차는 5년간 8조 5,000억 원 상생 패키지를 내놨다.",
-      "certainty": "[2차 인용]",
+      "headline": "옴론, 300 kg급 AMR 수주 개시…적재량 이전 세대의 최대 2.5배",
+      "source_label": "Business Wire(OMRON), 2026-12-01",
+      "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-1-omron-robotics-announces-start-of-orders-for-new-ld-series-autonomous-mobile-robots",
+      "detail": "LD-150·LD-300은 1 m 통로 주행·18분 무선 충전을 갖추고 2027년 1월 미주·유럽부터 출하한다.",
+      "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "램프의 핵심부품 포함 여부(2027년 1월 시행령)와 설비별 공제 선택이 증설 수익성을 가른다."
+      "sl_text": "미국·멕시코·폴란드 공장의 공정 간 대차 이송 자동화를 2027년 투자안에 올릴 수 있다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "",
-      "headline": "덴소·JINGS, 설명서 82건 기반 보전 AI 에이전트 정답률 90% 근접",
-      "source_label": "JINGS(PR TIMES), 2026-12-01",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000025.000138636.html",
-      "detail": "현장 질문·기대답변 세트로 한 건씩 검증했고, 범용 Copilot 검색은 필요 정답률에 못 미쳤다.",
+      "field_note": "2026-11-20 발행 트윈 자동 생성 건의 후속",
+      "headline": "후지쯔, 디지털 트윈 자동 조립 DTI 공개…구축·갱신 수 시간, 12월 시범 제공",
+      "source_label": "Fujitsu, 2026-12-02",
+      "source_url": "https://global.fujitsu/en-global/pr/news/2026/12/02-01",
+      "detail": "에이전트가 수요·조달·생산 모델을 지식 그래프로 맞춰 묶으며, 미국·영국·EU도 시범 대상이다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "다국어 매뉴얼이 흩어진 국내외 공장 보전 부서에서 바로 시범할 수 있고, 골든셋 기준이 먼저다."
+      "sl_text": "공정별로 따로 세우던 재계획을 한 트윈에서 검증할 수 있으나 법인 간 라인·설비 코드 통일이 전제다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-01 발행 IPF Japan 출품 정리의 후속",
-      "headline": "IPF Japan 2026 개막 첫날 5,151명 방문…해외 비중 19.6%",
-      "source_label": "IPF Japan 사무국, 2026-12-01",
-      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261201.pdf",
-      "detail": "전회(2023년) 5일 합계 해외 비중 10.6%보다 높지만, 출품사 신규 실측치는 아직 없다.",
+      "field_note": "2026-12-02 발행 IPF Japan 첫날 집계의 후속",
+      "headline": "IPF Japan 2026 2일 누적 12,635명…2023년 동기 대비 12.4% 감소",
+      "source_label": "IPF Japan 사무국, 2026-12-02",
+      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261202.pdf?timestamp=20261202",
+      "detail": "2일차 7,484명으로 격차는 줄었으나 출품사 실측 공개는 아직 없다.",
       "certainty": "[공식 발표]",
-      "sl_label": "리스크",
-      "sl_text": "형내도장·AI 보정·재생재 성형은 아직 공지 수치뿐이라 사양 반영 전 실연 조건을 받아야 한다."
+      "sl_label": "기회",
+      "sl_text": "일본 내 방문 둔화로 출품사 해외 영업이 강해질 수 있어 해외 공장 견적에 시험성형 실측치를 요구할 여지가 있다(추정)."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-02-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-03-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
