@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "slug": "2026-12-03-daily-brief",
+      "title": "제조업 기술 트렌드 일일 브리핑 - 2026년 12월 3일",
+      "date": "2026-12-03",
+      "tags": [
+        "NVIDIA",
+        "Fujitsu",
+        "디지털트윈",
+        "AI에이전트",
+        "OMRON",
+        "AMR",
+        "Motional",
+        "IPF Japan 2026"
+      ],
+      "summary": "NVIDIA는 GTC 워싱턴 D.C.에서 위스트론이 Omniverse 트윈으로 텍사스 조립라인 배치를 검증하고 품질 해석을 15시간에서 수 초로 줄였으며 코닝이 Nemotron 기반 FactoryTalk Conductor로 코드 생성을 시험하고 Cosmos 합성 결함 데이터와 Jetson 엣지 추론으로 광케이블 부품 검사를 개선하고 있다고 밝혔고, 엣지 AI 칩 IGX Thor는 IEC 61508 적합성 인증을 받았으며, ATS와 KCF Technologies는 예지보전 탐지부터 정비 실행·사후 검증까지 묶은 제휴를 맺었고, 중국 공업정보화부는 규모 이상 제조기업의 AI 응용 보급률이 30%를 넘었다고 밝혔다. 옴론은 이전 세대보다 적재량을 최대 2.5배 늘린 300 kg급 AMR LD-150·LD-300 수주를 미주·유럽에서 시작해 2027년 1월 출하하고, 모셔널은 라스베이거스 우버 네트워크에서 완전 무인 로보택시 상용 운행에 들어갔으며, 조이슨 계열 쥔성링시는 자유도 21개 로봇손 TeleHand Pro P21을, 코그넥스는 리얼센스 인수 완료를 발표했고, EU에서는 10월까지 12개월 누적 BEV 등록 260만 대가 가솔린차 250만 대를 처음 넘었다. 후지쯔는 AI 에이전트가 지식 그래프로 수요·조달·생산 모델을 맞춰 디지털 트윈을 수 시간 안에 자동 조립하는 Digital Twin Intelligence를 12월부터 일본·미국·영국·EU 등에서 시범 제공하고, NVIDIA는 에이전트 통제 런타임 OpenShell의 Rockwell FactoryTalk Conductor 통합과 80억 파라미터 판단 모델 Nemotron 3.5 Decision을, Emerson은 AspenTech AVA 에이전트 기능을 내놨으며, AWS re:Invent 제조 세션에서는 MCP로 MES·CMMS·ERP를 조회해 감지부터 정비 계획까지 68초에 끝내는 다중 에이전트 데모가 나왔다. 금형·사출은 IPF Japan 2026이 2일차 7,484명, 누적 12,635명을 집계해 2023년 같은 기간보다 12.4% 적었고, 회기 중 출품사의 신규 실측치 공개는 확인되지 않았다."
+    },
+    {
       "slug": "2026-12-02-daily-brief",
       "title": "제조업 기술 트렌드 일일 브리핑 - 2026년 12월 2일",
       "date": "2026-12-02",
