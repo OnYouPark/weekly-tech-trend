@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-03",
-  "slug": "2026-12-03-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-03",
+  "date": "2026-12-04",
+  "slug": "2026-12-04-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-04",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-11-18 발행 Rockwell·NVIDIA 엣지 AI 건의 후속",
-      "headline": "NVIDIA, GTC DC서 현장 사례 공개…위스트론 품질 해석 15시간→수 초",
-      "source_label": "NVIDIA Blog, 2026-12-01",
-      "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "detail": "코닝은 Cosmos 합성 결함 데이터와 Jetson 엣지 추론으로 광케이블 부품 검사를 개선 중이다.",
+      "field_note": "",
+      "headline": "산업부, 제조AX 현장인력 K-FDE 2만 명 양성…2030년까지 1만 명 현장 배치",
+      "source_label": "정책브리핑(산업통상부), 2026-12-03",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977121",
+      "detail": "청년 FDE 채용 기업은 M.AX 사업 가점을 받고, 1,000개 공장에 경력자·청년 1:1 파견이 열린다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "NG 판정분만 엣지 AI로 재판정하면 램프 외관검사 과검출을 검사기 교체 없이 줄일 수 있다."
+      "sl_text": "사출·도장 AI 과제와 외부 인력 데이터 접근 규정을 미리 정하면 가점과 인력을 함께 얻는다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "",
-      "headline": "옴론, 300 kg급 AMR 수주 개시…적재량 이전 세대의 최대 2.5배",
-      "source_label": "Business Wire(OMRON), 2026-12-01",
-      "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-1-omron-robotics-announces-start-of-orders-for-new-ld-series-autonomous-mobile-robots",
-      "detail": "LD-150·LD-300은 1 m 통로 주행·18분 무선 충전을 갖추고 2027년 1월 미주·유럽부터 출하한다.",
+      "field_note": "2026-12-02 발행 전기차 생산세액공제·현대차 상생 패키지 건의 후속",
+      "headline": "현대차 울산 EV공장 준공…연 최대 20만 대, 투자 2조 6,000억 원",
+      "source_label": "현대자동차 뉴스룸, 2026-12-03",
+      "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316",
+      "detail": "섀시 결합에 협동로봇 12대를, 도장 전 단계에 15㎛ 표면 결함 자동 검출을 적용했다.",
       "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "미국·멕시코·폴란드 공장의 공정 간 대차 이송 자동화를 2027년 투자안에 올릴 수 있다."
+      "sl_label": "변곡점",
+      "sl_text": "이 공법이 해외 거점 표준이 되면 램프 외관검사 기준과 키트·서열 납입을 고객 표준에 맞춰야 한다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-11-20 발행 트윈 자동 생성 건의 후속",
-      "headline": "후지쯔, 디지털 트윈 자동 조립 DTI 공개…구축·갱신 수 시간, 12월 시범 제공",
-      "source_label": "Fujitsu, 2026-12-02",
-      "source_url": "https://global.fujitsu/en-global/pr/news/2026/12/02-01",
-      "detail": "에이전트가 수요·조달·생산 모델을 지식 그래프로 맞춰 묶으며, 미국·영국·EU도 시범 대상이다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-11-24 발행 스마트공장 예산·2026-12-01 발행 M.AX 평가 건의 후속",
+      "headline": "산업부 2027년 M.AX·메가프로젝트 예산 3조 7,090억 원…119.7% 증가",
+      "source_label": "정책브리핑(산업통상부), 2026-12-03",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977105",
+      "detail": "제조 암묵지 AI 2,434억 원, 국가 제조데이터 라이브러리 1,158억 원 등 4개 사업이 신설됐다.",
+      "certainty": "[2차 인용]",
       "sl_label": "기회",
-      "sl_text": "공정별로 따로 세우던 재계획을 한 트윈에서 검증할 수 있으나 법인 간 라인·설비 코드 통일이 전제다."
+      "sl_text": "사출·도장·증착 숙련자 판단을 미리 과제로 정의하면 AX 투자 일부를 정부 과제로 돌릴 수 있다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-02 발행 IPF Japan 첫날 집계의 후속",
-      "headline": "IPF Japan 2026 2일 누적 12,635명…2023년 동기 대비 12.4% 감소",
-      "source_label": "IPF Japan 사무국, 2026-12-02",
-      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261202.pdf?timestamp=20261202",
-      "detail": "2일차 7,484명으로 격차는 줄었으나 출품사 실측 공개는 아직 없다.",
-      "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "일본 내 방문 둔화로 출품사 해외 영업이 강해질 수 있어 해외 공장 견적에 시험성형 실측치를 요구할 여지가 있다(추정)."
+      "field_note": "",
+      "headline": "hk group, 독일 자동차 성형사 Weberit 사출·블로우 사업 인수…잔여 인력 약 60명 승계",
+      "source_label": "LIESER 법률사무소, 2026-12-03",
+      "source_url": "https://www.lieser-rechtsanwaelte.de/aktuelles/erfolgreiche-sanierung-weberit-plastics-technologies-startet-mit-strategischem-investor-in-die-zukunft",
+      "detail": "회생 개시 때 123명이던 인력이 절반 이하로 줄었고, RESRG도 블로우 성형 거점을 독일로 모은다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "리스크",
+      "sl_text": "폴란드 공장 현지 성형·금형 협력사가 부실해지면 금형 회수와 부품 공급이 막힐 수 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-03-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-04-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
