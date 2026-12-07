@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-07",
-  "slug": "2026-12-07-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-07",
+  "date": "2026-12-08",
+  "slug": "2026-12-08-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-08",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-11-24 발행 2027년 스마트공장 구축지원사업 공고 후속",
-      "headline": "2027년 스마트공장 접수 개시…상생형 AX 43개사에 과제당 최대 18억 원",
-      "source_label": "전자신문, 2026-12-06",
-      "source_url": "https://www.etnews.com/20261206000115",
-      "detail": "삼성전자·LG CNS·메가존이 상생기관이며, 2개 공정 이상 '중간1' 고도화와 AI 도입이 필수다.",
+      "field_note": "",
+      "headline": "LG에너지솔루션, 사이버 공격에 망 일괄 차단…6개국 15개 공장 정지, 32시간 뒤 재가동 시작",
+      "source_label": "파이낸셜뉴스, 2026-12-07",
+      "source_url": "https://www.fnnews.com/news/202612072300234501",
+      "detail": "회사는 공장 제어권 상실은 없었다고 밝혔고, 7일 밤 기준 10곳이 재가동했다.",
       "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "1월 6일 마감 전 사출·도장 협력사 참여를 이끌면 공정 데이터 연계 기반을 60% 지원으로 갖춘다."
+      "sl_label": "리스크",
+      "sl_text": "거점 간 망이 묶인 부품사는 공장 단위 격리·단독 가동 기준이 없으면 같은 방식으로 납입이 끊긴다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-03 발행 모셔널 무인 로보택시 상용화 후속",
-      "headline": "KAMA '로보택시 경쟁축은 운영 생태계'…실증차 3,000대 앞두고 국산 부품 우대 제언",
-      "source_label": "아시아경제, 2026-12-06",
-      "source_url": "https://view.asiae.co.kr/article/2026120612510207868",
-      "detail": "2027년 국토부 자율차 예산 8,325억 원으로 5–6개 도시를 실증하고, 법 개정안은 상반기에 나온다.",
+      "field_note": "",
+      "headline": "중국, 출고합격증에 자율주행 등급 기재 의무화…GB 44721과 같은 2027년 7월 1일 시행",
+      "source_label": "IT之家, 2026-12-07",
+      "source_url": "https://www.ithome.com/1/038/095.htm",
+      "detail": "배터리 셀 모델도 함께 기재하며, 같은 날 아우디 E7X가 L3 도로시험 번호판을 받았다.",
       "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "요건 확정 전 고가동·정비성 램프·전장 사양을 완성차 선행 협의에 넣으면 공급 실적을 먼저 쌓는다."
+      "sl_label": "변곡점",
+      "sl_text": "등급이 차량별 법정 기록이 돼 중국향 센서 일체형 램프·커버도 등급별 사양 관리가 필요해진다."
     },
     {
       "field": "AI·디지털전환",
       "field_note": "",
-      "headline": "경총 조사, 100인 이상 제조기업 AI 공식 도입률 62.4%…업종 중 최고",
-      "source_label": "전자신문, 2026-12-06",
-      "source_url": "https://www.etnews.com/20261206000031",
-      "detail": "응답 395개사의 45.6%는 비공식 사용이고, 도입 애로 1위는 결과물 신뢰성(41.8%)이다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "리스크",
-      "sl_text": "사용 통제 없이 현장 자율 사용에 맡기면 도면·금형 데이터 유출과 AI 산출물 오류 책임이 함께 커진다."
+      "headline": "NTT·도시바, 클라우드 PLC 900km 상당 원격 제어 응답 최대 19.5ms…2027년도 이후 상용화",
+      "source_label": "NTT, 2026-12-07",
+      "source_url": "https://group.ntt/jp/newsrelease/2026/12/07/261207a.html",
+      "detail": "IOWN APN과 OT LAN 우선 제어를 묶었고, 우선 제어 없이는 고부하에서 제어가 멈췄다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "기회",
+      "sl_text": "20ms 허용 설비와 로컬 제어 필수 설비를 지금 나눠 두면 중앙·엣지 어느 쪽이든 전환 비용이 준다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-07-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-08-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
