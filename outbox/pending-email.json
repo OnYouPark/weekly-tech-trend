@@ -1,43 +1,54 @@
 {
-  "date": "2026-12-08",
-  "slug": "2026-12-08-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-08",
+  "date": "2026-12-09",
+  "slug": "2026-12-09-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-09",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "",
-      "headline": "LG에너지솔루션, 사이버 공격에 망 일괄 차단…6개국 15개 공장 정지, 32시간 뒤 재가동 시작",
-      "source_label": "파이낸셜뉴스, 2026-12-07",
-      "source_url": "https://www.fnnews.com/news/202612072300234501",
-      "detail": "회사는 공장 제어권 상실은 없었다고 밝혔고, 7일 밤 기준 10곳이 재가동했다.",
+      "field_note": "2026-12-08 발행 후속",
+      "headline": "LG에너지솔루션, 공격 이틀 만에 15곳 중 13곳 재가동…정부 현장조사 착수",
+      "source_label": "헤럴드경제, 2026-12-08",
+      "source_url": "https://biz.heraldcorp.com/article/10961971",
+      "detail": "카라왕·난징 2공장이 남았고, 생산시설이 ISMS 의무인증·주요정보통신기반시설 지정 밖이라는 제도 공백이 드러났다.",
       "certainty": "[2차 인용]",
       "sl_label": "리스크",
-      "sl_text": "거점 간 망이 묶인 부품사는 공장 단위 격리·단독 가동 기준이 없으면 같은 방식으로 납입이 끊긴다."
+      "sl_text": "법정 기준보다 고객사 보안 심사가 먼저 강화될 수 있어, 거점별 복구목표시간과 훈련 기록을 증빙 형태로 갖춰야 한다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "",
-      "headline": "중국, 출고합격증에 자율주행 등급 기재 의무화…GB 44721과 같은 2027년 7월 1일 시행",
-      "source_label": "IT之家, 2026-12-07",
-      "source_url": "https://www.ithome.com/1/038/095.htm",
-      "detail": "배터리 셀 모델도 함께 기재하며, 같은 날 아우디 E7X가 L3 도로시험 번호판을 받았다.",
+      "field_note": "2026-12-07 발행 후속",
+      "headline": "국토부, 무인 자율주행 실증도시 로드맵 12월 발표·2027년 초 추가 공모…실증차 3,000대 국면",
+      "source_label": "헤럴드경제, 2026-12-08",
+      "source_url": "https://biz.heraldcorp.com/article/10962706",
+      "detail": "원격관제·사이버보안·긴급출동을 맡는 '자율주행 서비스 사업자' 제도화도 함께 논의했다.",
       "certainty": "[2차 인용]",
-      "sl_label": "변곡점",
-      "sl_text": "등급이 차량별 법정 기록이 돼 중국향 센서 일체형 램프·커버도 등급별 사양 관리가 필요해진다."
+      "sl_label": "기회",
+      "sl_text": "실증차 개조 컨소시엄이 꾸려지는 시점이라 센서 일체형 램프·센서 세정 모듈의 실증 탑재를 제안할 창구가 생긴다."
     },
     {
       "field": "AI·디지털전환",
       "field_note": "",
-      "headline": "NTT·도시바, 클라우드 PLC 900km 상당 원격 제어 응답 최대 19.5ms…2027년도 이후 상용화",
-      "source_label": "NTT, 2026-12-07",
-      "source_url": "https://group.ntt/jp/newsrelease/2026/12/07/261207a.html",
-      "detail": "IOWN APN과 OT LAN 우선 제어를 묶었고, 우선 제어 없이는 고부하에서 제어가 멈췄다.",
+      "headline": "모빌테크, 90억 원 딥테크 과제 주관…디지털트윈 학습 AI를 이기종 로봇에 이식, 심투리얼 갭 5% 미만 목표",
+      "source_label": "스타트업엔, 2026-12-08",
+      "source_url": "https://www.startupn.kr/news/articleView.html?idxno=60933",
+      "detail": "AMR·로봇 팔을 한 체계로 묶어 한진 물류터미널 3곳에서 실증하고, 온디바이스 추론 100ms 이내를 목표로 한다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "기회",
+      "sl_text": "시뮬레이션 대비 현장 성능 손실을 수치로 관리하는 기준이 나와 로봇·AMR 발주 수용 기준에 넣을 근거가 된다."
+    },
+    {
+      "field": "금형·사출 기술",
+      "field_note": "2026-12-08 발행 후속",
+      "headline": "IPF Japan 2026 최종 방문객 34,243명, 2023년 대비 10.2% 감소",
+      "source_label": "IPF Japan 사무국, 2026-12-07",
+      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261205.pdf?timestamp=20261207",
+      "detail": "국내 방문객 감소(10.6%)가 해외(6.3%)보다 컸고, 2011년 이후 실제 개최 회차 중 가장 적다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "20ms 허용 설비와 로컬 제어 필수 설비를 지금 나눠 두면 중앙·엣지 어느 쪽이든 전환 비용이 준다."
+      "sl_text": "일본 내수 설비 수요 둔화 신호여서 2027년 일본산 사출기·주변기기 견적의 가격·납기 협상 여지가 커질 수 있다(간접 지표)."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-08-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-09-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
