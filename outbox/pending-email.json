@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-09",
-  "slug": "2026-12-09-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-09",
+  "date": "2026-12-10",
+  "slug": "2026-12-10-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-10",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-12-08 발행 후속",
-      "headline": "LG에너지솔루션, 공격 이틀 만에 15곳 중 13곳 재가동…정부 현장조사 착수",
-      "source_label": "헤럴드경제, 2026-12-08",
-      "source_url": "https://biz.heraldcorp.com/article/10961971",
-      "detail": "카라왕·난징 2공장이 남았고, 생산시설이 ISMS 의무인증·주요정보통신기반시설 지정 밖이라는 제도 공백이 드러났다.",
+      "field_note": "연속 3일째",
+      "headline": "LG에너지솔루션, 6개국 15개 공장 87시간 만에 전면 재가동…산업부 보안점검 추진 보도",
+      "source_label": "서울경제, 2026-12-09",
+      "source_url": "https://www.sedaily.com/article/20124906",
+      "detail": "12월 9일 밤 남경 2공장을 끝으로 재가동을 마치고 경찰청 국가수사본부에 수사를 의뢰했다. 산업부가 이르면 12월 말 반도체·자동차 등 주력 제조기업 보안점검을 추진한다는 보도가 나왔으나 계획 초안 단계다.",
       "certainty": "[2차 인용]",
       "sl_label": "리스크",
-      "sl_text": "법정 기준보다 고객사 보안 심사가 먼저 강화될 수 있어, 거점별 복구목표시간과 훈련 기록을 증빙 형태로 갖춰야 한다."
+      "sl_text": "공용 IT망 차단만으로 전 거점이 멈춘 사례여서, 거점별 MES 단독 운전 절차와 재가동 순서를 미리 정해 두지 않으면 한 거점 침해가 전 거점 납품 중단으로 번진다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-07 발행 후속",
-      "headline": "국토부, 무인 자율주행 실증도시 로드맵 12월 발표·2027년 초 추가 공모…실증차 3,000대 국면",
-      "source_label": "헤럴드경제, 2026-12-08",
-      "source_url": "https://biz.heraldcorp.com/article/10962706",
-      "detail": "원격관제·사이버보안·긴급출동을 맡는 '자율주행 서비스 사업자' 제도화도 함께 논의했다.",
-      "certainty": "[2차 인용]",
+      "field_note": "2026-12-03 발행 후속",
+      "headline": "Rivian, 앞뒤 RGB 라이트바 단 Uber 전용 로보택시 D2 공개…2028년 출시",
+      "source_label": "Rivian, 2026-12-09",
+      "source_url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+      "detail": "측면 유리 스크린에 Uber 로고·탑승자 이니셜을 띄우고, 감독형 핸즈프리 Point to Point를 다음 주부터 배포해 2027년 중반 전면 확대한다.",
+      "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "실증차 개조 컨소시엄이 꾸려지는 시점이라 센서 일체형 램프·센서 세정 모듈의 실증 탑재를 제안할 창구가 생긴다."
+      "sl_text": "외부 조명이 자율주행 상태·배차 차량 표시까지 맡게 돼, 다색 상태표시 라이트바가 램프사의 신규 제안 품목이 된다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "",
-      "headline": "모빌테크, 90억 원 딥테크 과제 주관…디지털트윈 학습 AI를 이기종 로봇에 이식, 심투리얼 갭 5% 미만 목표",
-      "source_label": "스타트업엔, 2026-12-08",
-      "source_url": "https://www.startupn.kr/news/articleView.html?idxno=60933",
-      "detail": "AMR·로봇 팔을 한 체계로 묶어 한진 물류터미널 3곳에서 실증하고, 온디바이스 추론 100ms 이내를 목표로 한다.",
-      "certainty": "[2차 인용]",
+      "field_note": "2026-12-03 발행 후속",
+      "headline": "후지쯔, 이종 로봇 협조 성공률 81.3%→98.3% Kozuchi Physical OS V1.0 개발",
+      "source_label": "후지쯔, 2026-12-09",
+      "source_url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
+      "detail": "3D 디지털트윈이 현장을 재현하고 LLM이 지시를 태스크로 나누며 수리최적화가 로봇별 작업을 배분한다. 수치는 자사 벤치마크 기준이다.",
+      "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "시뮬레이션 대비 현장 성능 손실을 수치로 관리하는 기준이 나와 로봇·AMR 발주 수용 기준에 넣을 근거가 된다."
+      "sl_text": "MES 작업지시를 로봇 태스크 단위로 정의하고 설비 상태를 데이터로 노출해 둔 공장이 실증 파트너·벤더 선정에서 앞선다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-08 발행 후속",
-      "headline": "IPF Japan 2026 최종 방문객 34,243명, 2023년 대비 10.2% 감소",
-      "source_label": "IPF Japan 사무국, 2026-12-07",
-      "source_url": "https://www.ipfjapan.jp/download/2026/pdf/ipf26_preliminary_visitor_count_20261205.pdf?timestamp=20261207",
-      "detail": "국내 방문객 감소(10.6%)가 해외(6.3%)보다 컸고, 2011년 이후 실제 개최 회차 중 가장 적다.",
+      "field_note": "",
+      "headline": "현대차·기아 무도장 컬러 복합재 내·외판 통합 후드, 2026 대한민국 기술대상 장관상",
+      "source_label": "현대자동차그룹 뉴스룸, 2026-12-09",
+      "source_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-korea-tech-festival-customer-centric-pbv-tech",
+      "detail": "플라스틱 복합재로 도장 없이 외장 컬러를 구현했으나 소재·공법·경량화율·양산 시점은 공개되지 않았다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "일본 내수 설비 수요 둔화 신호여서 2027년 일본산 사출기·주변기기 견적의 가격·납기 협상 여지가 커질 수 있다(간접 지표)."
+      "sl_text": "외판까지 무도장 성형이 넓어지면 램프 가니시·베젤의 도장 생략 VE 제안 근거가 되며, 고광택 사출 역량 확보가 전제다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-09-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-10-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
