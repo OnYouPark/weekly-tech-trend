@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-10",
-  "slug": "2026-12-10-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-10",
+  "date": "2026-12-11",
+  "slug": "2026-12-11-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-11",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "연속 3일째",
-      "headline": "LG에너지솔루션, 6개국 15개 공장 87시간 만에 전면 재가동…산업부 보안점검 추진 보도",
-      "source_label": "서울경제, 2026-12-09",
-      "source_url": "https://www.sedaily.com/article/20124906",
-      "detail": "12월 9일 밤 남경 2공장을 끝으로 재가동을 마치고 경찰청 국가수사본부에 수사를 의뢰했다. 산업부가 이르면 12월 말 반도체·자동차 등 주력 제조기업 보안점검을 추진한다는 보도가 나왔으나 계획 초안 단계다.",
+      "field_note": "연속 4일째",
+      "headline": "대통령, LG엔솔 사태 거론하며 10대 국가전략기술 시설 보안점검 지시",
+      "source_label": "전자신문, 2026-12-10",
+      "source_url": "https://etnews.com/20261210000200",
+      "detail": "같은 날 기반시설 디지털 자산 전수조사를 담은 국가사이버안보전략이 나왔고, 랜섬웨어 조직은 고영테크놀러지 AOI 모델 데이터 목록을 공개했다.",
       "certainty": "[2차 인용]",
       "sl_label": "리스크",
-      "sl_text": "공용 IT망 차단만으로 전 거점이 멈춘 사례여서, 거점별 MES 단독 운전 절차와 재가동 순서를 미리 정해 두지 않으면 한 거점 침해가 전 거점 납품 중단으로 번진다."
+      "sl_text": "검사장비 벤더가 판정 모델과 MES 연동 코드를 쥐고 있어, 벤더 원격접속 경로가 첫 점검 대상이 된다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-03 발행 후속",
-      "headline": "Rivian, 앞뒤 RGB 라이트바 단 Uber 전용 로보택시 D2 공개…2028년 출시",
-      "source_label": "Rivian, 2026-12-09",
-      "source_url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
-      "detail": "측면 유리 스크린에 Uber 로고·탑승자 이니셜을 띄우고, 감독형 핸즈프리 Point to Point를 다음 주부터 배포해 2027년 중반 전면 확대한다.",
-      "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "외부 조명이 자율주행 상태·배차 차량 표시까지 맡게 돼, 다색 상태표시 라이트바가 램프사의 신규 제안 품목이 된다."
+      "field_note": "",
+      "headline": "VW 이사회, 아우디 미국 조지아 공장(연 20만 대) 승인 보류…성탄절 전 결정",
+      "source_label": "eletric-vehicles.com, 2026-12-10",
+      "source_url": "https://eletric-vehicles.com/vw-group/audi/volkswagen-delays-audi-georgia-plant-vote-promises-decision-by-christmas/",
+      "detail": "미 상원의원은 행정부가 40억 달러 공장 건설을 조건으로 관세 경감을 제시했다고 밝혔고, 메르세데스는 독일 공장 유지를 확정했다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "변곡점",
+      "sl_text": "관세가 OEM별 '현지 투자–관세 경감' 거래로 바뀌어, 미국·멕시코 거점의 램프 물량 배분이 고객 OEM 조건서에 따라 갈린다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-03 발행 후속",
-      "headline": "후지쯔, 이종 로봇 협조 성공률 81.3%→98.3% Kozuchi Physical OS V1.0 개발",
-      "source_label": "후지쯔, 2026-12-09",
-      "source_url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
-      "detail": "3D 디지털트윈이 현장을 재현하고 LLM이 지시를 태스크로 나누며 수리최적화가 로봇별 작업을 배분한다. 수치는 자사 벤치마크 기준이다.",
+      "field_note": "2026-12-02 발행 후속",
+      "headline": "Siemens, CAD에 MCP 서버 탑재…자동 도면으로 검토 가능 도면까지 60–80% 단축 제시",
+      "source_label": "Siemens, 2026-12-09",
+      "source_url": "https://news.siemens.com/en-us/siemens-designcenter-2026-updates/",
+      "detail": "외부 AI 에이전트가 Teamcenter 설계 데이터를 맥락으로 CAD API에 접근하며, 단축률은 측정 조건 미공개 자사 수치다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "MES 작업지시를 로봇 태스크 단위로 정의하고 설비 상태를 데이터로 노출해 둔 공장이 실증 파트너·벤더 선정에서 앞선다."
+      "sl_text": "자체 연동 개발 없이 설계 검증·도면 작성 에이전트 PoC가 가능해졌다. 도면 보안 약정과 LLM 실행 위치 기준이 선행 조건이다."
     },
     {
       "field": "금형·사출 기술",
       "field_note": "",
-      "headline": "현대차·기아 무도장 컬러 복합재 내·외판 통합 후드, 2026 대한민국 기술대상 장관상",
-      "source_label": "현대자동차그룹 뉴스룸, 2026-12-09",
-      "source_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-korea-tech-festival-customer-centric-pbv-tech",
-      "detail": "플라스틱 복합재로 도장 없이 외장 컬러를 구현했으나 소재·공법·경량화율·양산 시점은 공개되지 않았다.",
-      "certainty": "[공식 발표]",
+      "headline": "ENGEL·Trexel, MuCell 발포 사출로 ABS 시편 사이클 36초→26초·중량 7% 감소 공개",
+      "source_label": "PlasticsToday, 2026-12-10",
+      "source_url": "https://www.plasticstoday.com/injection-molding/foaming-momentum-builds-at-engel-foammelt-days",
+      "detail": "유도가열 금형과 결합해 PC/ABS 패널에 고광택·텍스처면을 함께 구현했으나, 다캐비티 중량 편차는 양산 과제로 남았다.",
+      "certainty": "[2차 인용]",
       "sl_label": "기회",
-      "sl_text": "외판까지 무도장 성형이 넓어지면 램프 가니시·베젤의 도장 생략 VE 제안 근거가 되며, 고광택 사출 역량 확보가 전제다."
+      "sl_text": "휨이 렌즈 접합·실링에 직결되는 램프 하우징을 발포 사출 1순위 시험 대상으로 삼을 근거다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-10-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-11-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
