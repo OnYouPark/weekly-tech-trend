@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-11",
-  "slug": "2026-12-11-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-11",
+  "date": "2026-12-15",
+  "slug": "2026-12-15-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-15",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "연속 4일째",
-      "headline": "대통령, LG엔솔 사태 거론하며 10대 국가전략기술 시설 보안점검 지시",
-      "source_label": "전자신문, 2026-12-10",
-      "source_url": "https://etnews.com/20261210000200",
-      "detail": "같은 날 기반시설 디지털 자산 전수조사를 담은 국가사이버안보전략이 나왔고, 랜섬웨어 조직은 고영테크놀러지 AOI 모델 데이터 목록을 공개했다.",
-      "certainty": "[2차 인용]",
+      "field_note": "연속 5일째",
+      "headline": "Atlas Copco(2025년 매출 1,680억 크로나), 사이버 사고로 인터넷 연결 앱 일시 차단",
+      "source_label": "Atlas Copco, 2026-12-14",
+      "source_url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+      "detail": "조립공구·머신비전 공급사가 공격 유형·고객 영향을 밝히지 않은 채 외부 연결부터 끊고, 무결성 확인 뒤 단계적으로 재연결한다.",
+      "certainty": "[공식 발표]",
       "sl_label": "리스크",
-      "sl_text": "검사장비 벤더가 판정 모델과 MES 연동 코드를 쥐고 있어, 벤더 원격접속 경로가 첫 점검 대상이 된다."
+      "sl_text": "공급사는 사고 시 원격 서비스부터 끊는다. 체결공구·비전검사 설비가 원격접속·라이선스 서버 없이 돌아가는지 시험해 둘 시점이다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "",
-      "headline": "VW 이사회, 아우디 미국 조지아 공장(연 20만 대) 승인 보류…성탄절 전 결정",
-      "source_label": "eletric-vehicles.com, 2026-12-10",
-      "source_url": "https://eletric-vehicles.com/vw-group/audi/volkswagen-delays-audi-georgia-plant-vote-promises-decision-by-christmas/",
-      "detail": "미 상원의원은 행정부가 40억 달러 공장 건설을 조건으로 관세 경감을 제시했다고 밝혔고, 메르세데스는 독일 공장 유지를 확정했다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "변곡점",
-      "sl_text": "관세가 OEM별 '현지 투자–관세 경감' 거래로 바뀌어, 미국·멕시코 거점의 램프 물량 배분이 고객 OEM 조건서에 따라 갈린다."
+      "field_note": "2026-12-02 발행 후속",
+      "headline": "산업부 'EV 국내 점유율 50%도 장담 못 해'…현대차·기아·KAMA와 생태계 이행 MOU",
+      "source_label": "현대자동차그룹, 2026-12-14",
+      "source_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-kama-ev-ecosystem-competitiveness-mou",
+      "detail": "KAMA 등 5개 기관은 車 부품업계 M.AX 전환 MOU로 부품 공정 AI 도입 수요 조사와 로봇·방산 전환 과제 발굴에 착수했다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "기회",
+      "sl_text": "과제 발굴 단계라, 사출 외관검사·도장 결함 판정처럼 불량률·사이클타임으로 효과를 보일 과제를 협회 경로로 먼저 올릴 수 있다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-02 발행 후속",
-      "headline": "Siemens, CAD에 MCP 서버 탑재…자동 도면으로 검토 가능 도면까지 60–80% 단축 제시",
-      "source_label": "Siemens, 2026-12-09",
-      "source_url": "https://news.siemens.com/en-us/siemens-designcenter-2026-updates/",
-      "detail": "외부 AI 에이전트가 Teamcenter 설계 데이터를 맥락으로 CAD API에 접근하며, 단축률은 측정 조건 미공개 자사 수치다.",
+      "field_note": "2026-12-04 발행 후속",
+      "headline": "산업부, 성과 확인 AI 팩토리 75개 과제서 생산성 36.7% 향상·불량률 35.7% 감소 제시",
+      "source_label": "산업통상부, 2026-12-14",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172540/view?mno=&pageIndex=1",
+      "detail": "2027년 풀스택 AI 팩토리·제조 암묵지 AI 사업을 예고했으나, 수치는 지원 과제의 30.6%만 대상이고 집계 방식은 공개되지 않았다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "자체 연동 개발 없이 설계 검증·도면 작성 에이전트 PoC가 가능해졌다. 도면 보안 약정과 LLM 실행 위치 기준이 선행 조건이다."
+      "sl_text": "지원 단위가 공장·공급망 통합으로 커져, 사출·도장 조건 암묵지와 MES·OEE 데이터를 묶은 Tier 1 주도 과제로 선점할 여지가 있다."
     },
     {
       "field": "금형·사출 기술",
       "field_note": "",
-      "headline": "ENGEL·Trexel, MuCell 발포 사출로 ABS 시편 사이클 36초→26초·중량 7% 감소 공개",
-      "source_label": "PlasticsToday, 2026-12-10",
-      "source_url": "https://www.plasticstoday.com/injection-molding/foaming-momentum-builds-at-engel-foammelt-days",
-      "detail": "유도가열 금형과 결합해 PC/ABS 패널에 고광택·텍스처면을 함께 구현했으나, 다캐비티 중량 편차는 양산 과제로 남았다.",
+      "headline": "ENGEL·Sumitomo (SHI) Demag, 2027년 1월 1일부로 생산총괄·영업총괄 각각 교체",
+      "source_label": "PlasticsToday, 2026-12-14",
+      "source_url": "https://www.plasticstoday.com/injection-molding/engel-names-martin-weger-chief-production-officer",
+      "detail": "ENGEL 신임 CPO는 글로벌 생산망·SCM을 맡아 온 내부 인사이고, Sumitomo Demag은 서비스 대응 속도를 경쟁 요소로 내걸었다.",
       "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "휨이 렌즈 접합·실링에 직결되는 램프 하우징을 발포 사출 1순위 시험 대상으로 삼을 근거다."
+      "sl_label": "리스크",
+      "sl_text": "급변 가능성은 낮으나, 2027년 도입 사출기의 조립 거점·납기·FAT 일정과 서비스 SLA를 체제 전환 전에 문서로 확정해 둘 필요가 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-11-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-15-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
