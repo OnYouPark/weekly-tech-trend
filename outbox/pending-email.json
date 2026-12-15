@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-15",
-  "slug": "2026-12-15-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-15",
+  "date": "2026-12-16",
+  "slug": "2026-12-16-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-16",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "연속 5일째",
-      "headline": "Atlas Copco(2025년 매출 1,680억 크로나), 사이버 사고로 인터넷 연결 앱 일시 차단",
-      "source_label": "Atlas Copco, 2026-12-14",
-      "source_url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
-      "detail": "조립공구·머신비전 공급사가 공격 유형·고객 영향을 밝히지 않은 채 외부 연결부터 끊고, 무결성 확인 뒤 단계적으로 재연결한다.",
-      "certainty": "[공식 발표]",
+      "field_note": "연속 6일째",
+      "headline": "국가사이버안보센터, 사이버 위기경보 '주의'로 상향…2027년 1월 14일까지 유지",
+      "source_label": "보안뉴스, 2026-12-15",
+      "source_url": "https://www.boannews.com/news/articleView.html?idxno=148000",
+      "detail": "AI 악용 해킹과 국내외 침해 연속이 근거이며, 공공기관에 비상대응·신속 패치·징후 즉시 통보를 요구했다.",
+      "certainty": "[2차 인용]",
       "sl_label": "리스크",
-      "sl_text": "공급사는 사고 시 원격 서비스부터 끊는다. 체결공구·비전검사 설비가 원격접속·라이선스 서버 없이 돌아가는지 시험해 둘 시점이다."
+      "sl_text": "연말 휴무·정기 보전과 겹쳐 벤더 원격접속은 늘고 감시는 준다. 휴무 전 원격 계정과 칠러·온조기 등 유틸리티 제어기 외부 노출을 점검할 때다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-02 발행 후속",
-      "headline": "산업부 'EV 국내 점유율 50%도 장담 못 해'…현대차·기아·KAMA와 생태계 이행 MOU",
-      "source_label": "현대자동차그룹, 2026-12-14",
-      "source_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-kama-ev-ecosystem-competitiveness-mou",
-      "detail": "KAMA 등 5개 기관은 車 부품업계 M.AX 전환 MOU로 부품 공정 AI 도입 수요 조사와 로봇·방산 전환 과제 발굴에 착수했다.",
+      "field_note": "",
+      "headline": "유럽의회, 2035년 승용차 CO2 목표 100%→95% 완화·한국산 부품 EU 원산지 산입안 채택",
+      "source_label": "European Parliament, 2026-12-15",
+      "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+      "detail": "산업가속법 위원회안은 배터리 외 일본·한국산 부품을 원산지에 일부 산입하고 다른 제3국은 막았다. 이사회 협상 전이다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "과제 발굴 단계라, 사출 외관검사·도장 결함 판정처럼 불량률·사이클타임으로 효과를 보일 과제를 협회 경로로 먼저 올릴 수 있다."
+      "sl_text": "확정 시 한국 생산분은 산입되고 중국 생산분은 빠진다. 유럽향 램프·전장품 생산지를 원산지 기준으로 재검토할 근거다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-04 발행 후속",
-      "headline": "산업부, 성과 확인 AI 팩토리 75개 과제서 생산성 36.7% 향상·불량률 35.7% 감소 제시",
-      "source_label": "산업통상부, 2026-12-14",
-      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172540/view?mno=&pageIndex=1",
-      "detail": "2027년 풀스택 AI 팩토리·제조 암묵지 AI 사업을 예고했으나, 수치는 지원 과제의 30.6%만 대상이고 집계 방식은 공개되지 않았다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-12-15 발행 후속",
+      "headline": "SKAI·KAIST, 제조 데이터 지식그래프 전략 공개…자사 시험서 토큰 33%·비용 18% 절감",
+      "source_label": "인더스트리뉴스, 2026-12-15",
+      "source_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91525",
+      "detail": "검사·부품 이력·정비 기록을 그래프DB로 엮어 불량 원인을 근거와 함께 제시한다. 수치는 41개 질문 자사 시험 결과다.",
+      "certainty": "[2차 인용]",
       "sl_label": "기회",
-      "sl_text": "지원 단위가 공장·공급망 통합으로 커져, 사출·도장 조건 암묵지와 MES·OEE 데이터를 묶은 Tier 1 주도 과제로 선점할 여지가 있다."
+      "sl_text": "표준 불량·비가동 코드를 그래프 관계 어휘로 쓰면 라인 이전·공장 간 이관 때 불량 원인 재탐색 비용을 줄일 수 있다."
     },
     {
       "field": "금형·사출 기술",
       "field_note": "",
-      "headline": "ENGEL·Sumitomo (SHI) Demag, 2027년 1월 1일부로 생산총괄·영업총괄 각각 교체",
-      "source_label": "PlasticsToday, 2026-12-14",
-      "source_url": "https://www.plasticstoday.com/injection-molding/engel-names-martin-weger-chief-production-officer",
-      "detail": "ENGEL 신임 CPO는 글로벌 생산망·SCM을 맡아 온 내부 인사이고, Sumitomo Demag은 서비스 대응 속도를 경쟁 요소로 내걸었다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "리스크",
-      "sl_text": "급변 가능성은 낮으나, 2027년 도입 사출기의 조립 거점·납기·FAT 일정과 서비스 SLA를 체제 전환 전에 문서로 확정해 둘 필요가 있다."
+      "headline": "12월 유럽 범용수지 인하…모노머 기준가 SM 톤당 391유로·C2·C3 각 110유로 하락",
+      "source_label": "KunststoffWeb(KI), 2026-12-15",
+      "source_url": "https://www.kunststoffweb.de/polymerpreis-news/standard-thermoplaste_preise_sacken_im_dezember_merklich_ab_pp260106",
+      "detail": "중국 ABS·PC·PMMA·PBT도 원료가 하락으로 12월 추가 인하가 전망됐다. 수요 회복이 아닌 원가 연동 조정이다.",
+      "certainty": "[업계 분석]",
+      "sl_label": "기회",
+      "sl_text": "1분기 렌즈·하우징 수지 단가 갱신에 인하 근거가 생겼다. 유가 반등에 대비한 원료 인덱스 연동 조항을 함께 넣을 시점이다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-15-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-16-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
