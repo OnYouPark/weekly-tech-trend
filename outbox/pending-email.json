@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-16",
-  "slug": "2026-12-16-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-16",
+  "date": "2026-12-17",
+  "slug": "2026-12-17-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-17",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "연속 6일째",
-      "headline": "국가사이버안보센터, 사이버 위기경보 '주의'로 상향…2027년 1월 14일까지 유지",
-      "source_label": "보안뉴스, 2026-12-15",
-      "source_url": "https://www.boannews.com/news/articleView.html?idxno=148000",
-      "detail": "AI 악용 해킹과 국내외 침해 연속이 근거이며, 공공기관에 비상대응·신속 패치·징후 즉시 통보를 요구했다.",
-      "certainty": "[2차 인용]",
+      "field_note": "",
+      "headline": "UpKeep 조사, 정비 AI 사용 27.2%→38.7%…고장 예측 활용은 22.2%로 감소",
+      "source_label": "UpKeep(PR Newswire), 2026-12-15",
+      "source_url": "https://prnewswire.com/news-releases/ai-use-in-maintenance-climbs-to-38-7-as-teams-adopt-it-for-labor-hour-savings-with-enthusiasm-holding-flat-302964297.html",
+      "detail": "정비 데이터를 운영·구매·재무와 자동 연계한 팀(11.4%)만 ROI 설명력이 높았다(55.8% 대 15.7%).",
+      "certainty": "[공식 발표]",
       "sl_label": "리스크",
-      "sl_text": "연말 휴무·정기 보전과 겹쳐 벤더 원격접속은 늘고 감시는 준다. 휴무 전 원격 계정과 칠러·온조기 등 유틸리티 제어기 외부 노출을 점검할 때다."
+      "sl_text": "데이터 연계 없이 예지보전 AI를 들이면 투자 회수 근거가 약하다. 비가동 코드 표준화와 MES 연계가 먼저다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "",
-      "headline": "유럽의회, 2035년 승용차 CO2 목표 100%→95% 완화·한국산 부품 EU 원산지 산입안 채택",
-      "source_label": "European Parliament, 2026-12-15",
-      "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
-      "detail": "산업가속법 위원회안은 배터리 외 일본·한국산 부품을 원산지에 일부 산입하고 다른 제3국은 막았다. 이사회 협상 전이다.",
+      "field_note": "2026-12-07 발행 주간 종합 후속",
+      "headline": "보스턴다이나믹스, 현대차 HMGMA 시험 셀서 아틀라스 시퀀싱 완료율 98%·개입 20분당 1회",
+      "source_label": "Boston Dynamics, 2026-12-16",
+      "source_url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+      "detail": "MES 주문 수신부터 바코드 스캔·대차 삽입·완료 회신까지 작업 단위로 평가했다. 속도는 실생산 요구의 절반이다.",
       "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "확정 시 한국 생산분은 산입되고 중국 생산분은 빠진다. 유럽향 램프·전장품 생산지를 원산지 기준으로 재검토할 근거다."
+      "sl_label": "변곡점",
+      "sl_text": "보도대로 2028년 HMGMA 시퀀싱 투입이 시작되면 북미 납품 대차·라벨·적재 방식이 로봇 피킹 조건이 될 수 있다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-15 발행 후속",
-      "headline": "SKAI·KAIST, 제조 데이터 지식그래프 전략 공개…자사 시험서 토큰 33%·비용 18% 절감",
-      "source_label": "인더스트리뉴스, 2026-12-15",
-      "source_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91525",
-      "detail": "검사·부품 이력·정비 기록을 그래프DB로 엮어 불량 원인을 근거와 함께 제시한다. 수치는 41개 질문 자사 시험 결과다.",
-      "certainty": "[2차 인용]",
+      "field_note": "2026-12-15 발행 주간 종합 후속",
+      "headline": "Arm·Anthropic, 에이전트–설비 연결 규격 MHS를 산업자동화로 확장…5개사 채택·검토",
+      "source_label": "Arm Newsroom, 2026-12-16",
+      "source_url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "detail": "허용 동작은 장비 소유자가 정하고 안전 한계는 장비가 집행한다. 아직 연구 프리뷰 단계다.",
+      "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "표준 불량·비가동 코드를 그래프 관계 어휘로 쓰면 라인 이전·공장 간 이관 때 불량 원인 재탐색 비용을 줄일 수 있다."
+      "sl_text": "설비사마다 따로 하던 코봇·카메라 연동을 공통 규격으로 묶을 후보다. 2027년 상반기 공개 전까지는 시험 셀 PoC로 한정한다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "",
-      "headline": "12월 유럽 범용수지 인하…모노머 기준가 SM 톤당 391유로·C2·C3 각 110유로 하락",
-      "source_label": "KunststoffWeb(KI), 2026-12-15",
-      "source_url": "https://www.kunststoffweb.de/polymerpreis-news/standard-thermoplaste_preise_sacken_im_dezember_merklich_ab_pp260106",
-      "detail": "중국 ABS·PC·PMMA·PBT도 원료가 하락으로 12월 추가 인하가 전망됐다. 수요 회복이 아닌 원가 연동 조정이다.",
-      "certainty": "[업계 분석]",
-      "sl_label": "기회",
-      "sl_text": "1분기 렌즈·하우징 수지 단가 갱신에 인하 근거가 생겼다. 유가 반등에 대비한 원료 인덱스 연동 조항을 함께 넣을 시점이다."
+      "field_note": "2026-12-15 발행 후속 · 인접 영역",
+      "headline": "EU 집행위, 순환경제법 제안 채택…EPR 조화·재생 플라스틱 기준 명확화, 기업 비용 연 38억 유로 절감 추정",
+      "source_label": "European Commission, 2026-12-15",
+      "source_url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en",
+      "detail": "재생원료의 폐기물 종료 지위를 회원국 간 상호인정해 역내 거래를 단순화한다. 의회·이사회 심의 전이다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "리스크",
+      "sl_text": "보도 초안대로 차량 분담금이 재생원료 함량과 연동되면 EU 완성차가 하우징·브래킷 재생수지 데이터를 요구할 수 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-16-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-17-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
