@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "slug": "2026-12-16-production",
+      "title": "생산기술 신규기술 브리핑 - 2026년 12월 3주차",
+      "date": "2026-12-16",
+      "type": "production",
+      "period": "2026년 12월 3주차",
+      "tags": [
+        "ESOX-PLAST",
+        "MuCell",
+        "Envalior Pocan",
+        "UL 3115",
+        "ABB RobotDriver",
+        "Seres AIROB",
+        "Ti5 Robot",
+        "Kozuchi Physical OS"
+      ],
+      "summary": "사출은 장비사 신제품 발표 공백 속에 WITTMANN 고객 ESOX-PLAST가 서보유압 사출기 3대·패드인쇄·카메라 검사·조립을 사출기 상부 버퍼로 묶어 월–금 24시간 대부분 무인으로 돌리는 연 최대 400만 개 규모 자동차 시트 래치 셀을 공개했고, ENGEL·Trexel은 MuCell 미세발포를 유도가열 금형·가스 카운터프레셔와 결합해 가시 부품 외관 한계를 보완하는 성형을 시연하며 ABS 시편 사이클 36초에서 26초 단축 사례를 제시함. 로봇은 LG전자가 테네시 공장 PoC 데이터로 VLA 소프트웨어의 UL 3115 인증을 받아 학습형 로봇 제어의 제3자 AI 안전 평가 사례를 만들었고, ABB는 OmniCore 로봇을 Python·C++·ROS 2로 외부 제어하고 텔레오퍼레이션 시연 데이터를 수집하는 RobotDriver를 공개했으며, 세레스는 자체 완성차 공장의 검사·물류 로봇을 AIROB 브랜드로 묶어 범용 섀시 플랫폼·SDK 외부 공급을 선언함"
+    },
+    {
       "slug": "2026-12-16-daily-brief",
       "title": "제조업 기술 트렌드 일일 브리핑 - 2026년 12월 16일",
       "date": "2026-12-16",
