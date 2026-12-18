@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-17",
-  "slug": "2026-12-17-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-17",
+  "date": "2026-12-18",
+  "slug": "2026-12-18-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-18",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "",
-      "headline": "UpKeep 조사, 정비 AI 사용 27.2%→38.7%…고장 예측 활용은 22.2%로 감소",
-      "source_label": "UpKeep(PR Newswire), 2026-12-15",
-      "source_url": "https://prnewswire.com/news-releases/ai-use-in-maintenance-climbs-to-38-7-as-teams-adopt-it-for-labor-hour-savings-with-enthusiasm-holding-flat-302964297.html",
-      "detail": "정비 데이터를 운영·구매·재무와 자동 연계한 팀(11.4%)만 ROI 설명력이 높았다(55.8% 대 15.7%).",
-      "certainty": "[공식 발표]",
-      "sl_label": "리스크",
-      "sl_text": "데이터 연계 없이 예지보전 AI를 들이면 투자 회수 근거가 약하다. 비가동 코드 표준화와 MES 연계가 먼저다."
+      "field_note": "2026-12-17 발행 에이전트 연결 흐름 후속",
+      "headline": "이즈파크·다쏘, APS에 생성형 AI 연결…작업지시 202건 중 납기초과 18건·원인 공정 식별",
+      "source_label": "FA저널, 2026-12-18",
+      "source_url": "https://fajournal.com/news/articleView.html?idxno=21685",
+      "detail": "DELMIA Ortems 계획을 읽기 전용으로 조회해 지연 시작 공정을 답하고, 발주 메일·손글씨 일보를 구조화한다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "기회",
+      "sl_text": "시스템 교체 없이 납기지연 원인 추적을 시험할 수 있으나, BOM·라우팅·UPH 기준정보 정비가 먼저다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-07 발행 주간 종합 후속",
-      "headline": "보스턴다이나믹스, 현대차 HMGMA 시험 셀서 아틀라스 시퀀싱 완료율 98%·개입 20분당 1회",
-      "source_label": "Boston Dynamics, 2026-12-16",
-      "source_url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
-      "detail": "MES 주문 수신부터 바코드 스캔·대차 삽입·완료 회신까지 작업 단위로 평가했다. 속도는 실생산 요구의 절반이다.",
+      "field_note": "",
+      "headline": "Agility, 상장 후 첫 업데이트서 파이프라인 30→40곳·완성차·대형 부품사 유료 고객 공개",
+      "source_label": "SEC EDGAR(Agility 8-K), 2026-12-16",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm",
+      "detail": "Digit 5는 9분 충전·일 20시간 이상 가동을 목표로 2027년 말 출시하고 용도를 외관검사·품질관리로 넓힌다.",
       "certainty": "[공식 발표]",
-      "sl_label": "변곡점",
-      "sl_text": "보도대로 2028년 HMGMA 시퀀싱 투입이 시작되면 북미 납품 대차·라벨·적재 방식이 로봇 피킹 조건이 될 수 있다."
+      "sl_label": "기회",
+      "sl_text": "Schaeffler 등 대형 부품사가 운영 경험을 쌓는 중이다. 북미 토트 운반·적재를 파일럿 후보로 정해 둘 때다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-15 발행 주간 종합 후속",
-      "headline": "Arm·Anthropic, 에이전트–설비 연결 규격 MHS를 산업자동화로 확장…5개사 채택·검토",
-      "source_label": "Arm Newsroom, 2026-12-16",
-      "source_url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-      "detail": "허용 동작은 장비 소유자가 정하고 안전 한계는 장비가 집행한다. 아직 연구 프리뷰 단계다.",
+      "field_note": "",
+      "headline": "TCS 조사, 생산 AI 도입 제조사 86% 이익률 개선…70%는 성공 사례 확산 보류",
+      "source_label": "TCS, 2026-12-16",
+      "source_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+      "detail": "북미·유럽 302명 중 다공장 응답자 36%는 추가 공장 구축비가 첫 공장보다 높다고 답했다.",
       "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "설비사마다 따로 하던 코봇·카메라 연동을 공통 규격으로 묶을 후보다. 2027년 상반기 공개 전까지는 시험 셀 PoC로 한정한다."
+      "sl_label": "리스크",
+      "sl_text": "국내 AI 성과를 해외 거점에 복제할 때 비용이 줄지 않을 수 있어, 거점 공통 태그 표준·배포 절차를 먼저 정해야 한다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-15 발행 후속 · 인접 영역",
-      "headline": "EU 집행위, 순환경제법 제안 채택…EPR 조화·재생 플라스틱 기준 명확화, 기업 비용 연 38억 유로 절감 추정",
-      "source_label": "European Commission, 2026-12-15",
-      "source_url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en",
-      "detail": "재생원료의 폐기물 종료 지위를 회원국 간 상호인정해 역내 거래를 단순화한다. 의회·이사회 심의 전이다.",
+      "field_note": "",
+      "headline": "미 국방부 OSC, 금형·사출 기업 Atomic에 최대 11억 2,500만 달러 조건부 대출 약정",
+      "source_label": "Atomic Industries, 2026-12-16",
+      "source_url": "https://replicator.com/",
+      "detail": "민간 매칭까지 총 22억 5,000만 달러로 금형 설계·제작·사출·다이캐스팅을 한 캠퍼스에 묶는 비구속 약정이다.",
       "certainty": "[공식 발표]",
-      "sl_label": "리스크",
-      "sl_text": "보도 초안대로 차량 분담금이 재생원료 함량과 연동되면 EU 완성차가 하우징·브래킷 재생수지 데이터를 요구할 수 있다."
+      "sl_label": "기회",
+      "sl_text": "2027년 부지 확정 뒤 북미 거점 설변·수리·백업 금형의 현지 조달 선택지가 생길 수 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-17-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-18-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
