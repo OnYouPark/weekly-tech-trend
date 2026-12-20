@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-18",
-  "slug": "2026-12-18-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-18",
+  "date": "2026-12-21",
+  "slug": "2026-12-21-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-21",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-12-17 발행 에이전트 연결 흐름 후속",
-      "headline": "이즈파크·다쏘, APS에 생성형 AI 연결…작업지시 202건 중 납기초과 18건·원인 공정 식별",
-      "source_label": "FA저널, 2026-12-18",
-      "source_url": "https://fajournal.com/news/articleView.html?idxno=21685",
-      "detail": "DELMIA Ortems 계획을 읽기 전용으로 조회해 지연 시작 공정을 답하고, 발주 메일·손글씨 일보를 구조화한다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "시스템 교체 없이 납기지연 원인 추적을 시험할 수 있으나, BOM·라우팅·UPH 기준정보 정비가 먼저다."
+      "field_note": "2026-12-16 발행 사이버 위기경보 후속",
+      "headline": "정부 사이버보안 종합대책…해킹 법정형 5년→10년, 2027년 1분기 취약점 자율 점검",
+      "source_label": "대한민국 정책브리핑, 2026-12-18",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322",
+      "detail": "과징금 감경을 평소 보호 투자·적기 패치 이력과 연동한다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "리스크",
+      "sl_text": "거점 MES 연계 방화벽 예외·원격접속 계정도 점검 대상이며, 점검 기록이 없으면 사고 때 감경 근거가 없다."
     },
     {
       "field": "로보틱스·모빌리티",
       "field_note": "",
-      "headline": "Agility, 상장 후 첫 업데이트서 파이프라인 30→40곳·완성차·대형 부품사 유료 고객 공개",
-      "source_label": "SEC EDGAR(Agility 8-K), 2026-12-16",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm",
-      "detail": "Digit 5는 9분 충전·일 20시간 이상 가동을 목표로 2027년 말 출시하고 용도를 외관검사·품질관리로 넓힌다.",
-      "certainty": "[공식 발표]",
-      "sl_label": "기회",
-      "sl_text": "Schaeffler 등 대형 부품사가 운영 경험을 쌓는 중이다. 북미 토트 운반·적재를 파일럿 후보로 정해 둘 때다."
+      "headline": "현대모비스, 1조 6,000억 원 매수청구에도 램프사업 분할 원안 추진",
+      "source_label": "서울파이낸스, 2026-12-18",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=646186",
+      "detail": "지난해 매출 약 1조 220억 원 사업을 2027년 4월 분할해 OP모빌리티에 6,000억 원에 넘긴다.",
+      "certainty": "[2차 인용]",
+      "sl_label": "변곡점",
+      "sl_text": "현대차·기아의 계열 램프 공급사가 외국계로 바뀌어 램프 수주 경쟁 조건이 달라질 수 있다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "",
-      "headline": "TCS 조사, 생산 AI 도입 제조사 86% 이익률 개선…70%는 성공 사례 확산 보류",
-      "source_label": "TCS, 2026-12-16",
-      "source_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
-      "detail": "북미·유럽 302명 중 다공장 응답자 36%는 추가 공장 구축비가 첫 공장보다 높다고 답했다.",
+      "field_note": "2026-12-18 발행 PLM 공급사 재편 후속",
+      "headline": "르네사스, PLM 업체 Aras를 22억 5,000만 달러 현금 인수",
+      "source_label": "Renesas, 2026-12-18",
+      "source_url": "https://www.renesas.com/en/about/newsroom/renesas-acquire-aras-connect-product-data-design-manufacturing-through-digital-thread",
+      "detail": "BOM·설계변경을 잇는 Aras Innovator를 ECAD(Altium)와 묶는다.",
       "certainty": "[공식 발표]",
       "sl_label": "리스크",
-      "sl_text": "국내 AI 성과를 해외 거점에 복제할 때 비용이 줄지 않을 수 있어, 거점 공통 태그 표준·배포 절차를 먼저 정해야 한다."
+      "sl_text": "PLM이 모회사 전략에 묶일 수 있어 계약에 BOM·설계변경 데이터 개방 API·반출 조건을 넣어야 한다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "",
-      "headline": "미 국방부 OSC, 금형·사출 기업 Atomic에 최대 11억 2,500만 달러 조건부 대출 약정",
-      "source_label": "Atomic Industries, 2026-12-16",
-      "source_url": "https://replicator.com/",
-      "detail": "민간 매칭까지 총 22억 5,000만 달러로 금형 설계·제작·사출·다이캐스팅을 한 캠퍼스에 묶는 비구속 약정이다.",
+      "field_note": "2026-12-10 발행 순환경제 기본계획 후속, 인접 영역",
+      "headline": "기후부, 열분해유 품질기준 실증 특례 모집…1월 31일까지, 실증 최대 4년",
+      "source_label": "대한민국 정책브리핑, 2026-12-21",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617",
+      "detail": "법정 기준 6종에 수요처 핵심 항목인 염소가 빠진 문제를 실증으로 고친다.",
       "certainty": "[공식 발표]",
       "sl_label": "기회",
-      "sl_text": "2027년 부지 확정 뒤 북미 거점 설변·수리·백업 금형의 현지 조달 선택지가 생길 수 있다."
+      "sl_text": "기준이 정비되면 질량균형 재생 PC·ABS 국내 공급이 넓어져, 렌즈·하우징 재생원료 대응 경로가 생긴다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-18-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-21-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
