@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-21",
-  "slug": "2026-12-21-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-21",
+  "date": "2026-12-22",
+  "slug": "2026-12-22-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-22",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-12-16 발행 사이버 위기경보 후속",
-      "headline": "정부 사이버보안 종합대책…해킹 법정형 5년→10년, 2027년 1분기 취약점 자율 점검",
-      "source_label": "대한민국 정책브리핑, 2026-12-18",
-      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322",
-      "detail": "과징금 감경을 평소 보호 투자·적기 패치 이력과 연동한다.",
+      "field_note": "2026-12-10 발행 제조기업 보안점검 추진 보도 후속",
+      "headline": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…2개 반이 4개 분야 점검",
+      "source_label": "산업통상부, 2026-12-21",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172569/view?mno=&pageIndex=1",
+      "detail": "핵심기술 보유기업과 주요 협력사가 자체 점검 후 자문단 현장 점검을 받는다.",
       "certainty": "[공식 발표]",
       "sl_label": "리스크",
-      "sl_text": "거점 MES 연계 방화벽 예외·원격접속 계정도 점검 대상이며, 점검 기록이 없으면 사고 때 감경 근거가 없다."
+      "sl_text": "협력사로 점검받을 수 있으나 제어망 항목이 없어 라인 망 분리·복구 절차는 자체 증빙해야 한다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "",
-      "headline": "현대모비스, 1조 6,000억 원 매수청구에도 램프사업 분할 원안 추진",
-      "source_label": "서울파이낸스, 2026-12-18",
-      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=646186",
-      "detail": "지난해 매출 약 1조 220억 원 사업을 2027년 4월 분할해 OP모빌리티에 6,000억 원에 넘긴다.",
+      "field_note": "2026-12-21 발행 아틀라스 HMGMA 시범 후속",
+      "headline": "기아, CES 2027서 아틀라스 물류 투입·이지스왑 상용화 전략 예고…PBV 콘셉트카 4종",
+      "source_label": "PR Newswire(기아 배포), 2026-12-21",
+      "source_url": "https://www.prnewswire.com/apac/news-releases/kia-to-unveil-vision-for-future-mobility-at-ces-2027-302972203.html",
+      "detail": "아틀라스 물류 용도 공개는 처음이며 발표일 현대차 주가는 15.23% 올랐다.",
       "certainty": "[2차 인용]",
-      "sl_label": "변곡점",
-      "sl_text": "현대차·기아의 계열 램프 공급사가 외국계로 바뀌어 램프 수주 경쟁 조건이 달라질 수 있다."
+      "sl_label": "기회",
+      "sl_text": "차체 교체형 PBV의 램프 장착 위치와 탈착 내구·방수·조사각 기준이 새 협의 항목이 된다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-18 발행 PLM 공급사 재편 후속",
-      "headline": "르네사스, PLM 업체 Aras를 22억 5,000만 달러 현금 인수",
-      "source_label": "Renesas, 2026-12-18",
-      "source_url": "https://www.renesas.com/en/about/newsroom/renesas-acquire-aras-connect-product-data-design-manufacturing-through-digital-thread",
-      "detail": "BOM·설계변경을 잇는 Aras Innovator를 ECAD(Altium)와 묶는다.",
+      "field_note": "2026-12-15 발행 M.AX AI 팩토리 정책 후속",
+      "headline": "과기정통부, 피지컬 AI 데이터 가이드라인 초안…'모두의 AI 공장장' 22곳 진단",
+      "source_label": "대한민국 정책브리핑, 2026-12-21",
+      "source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978434",
+      "detail": "로봇 대수·적용 구간 진단은 2027년 스마트공장 지원사업과 연계된다.",
       "certainty": "[공식 발표]",
-      "sl_label": "리스크",
-      "sl_text": "PLM이 모회사 전략에 묶일 수 있어 계약에 BOM·설계변경 데이터 개방 API·반출 조건을 넣어야 한다."
+      "sl_label": "기회",
+      "sl_text": "협력사 진단·구축 지원과 2027년 앵커기업 과제를 묶어 사출·조립 셀 실증을 추진할 수 있다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-10 발행 순환경제 기본계획 후속, 인접 영역",
-      "headline": "기후부, 열분해유 품질기준 실증 특례 모집…1월 31일까지, 실증 최대 4년",
-      "source_label": "대한민국 정책브리핑, 2026-12-21",
-      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617",
-      "detail": "법정 기준 6종에 수요처 핵심 항목인 염소가 빠진 문제를 실증으로 고친다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-12-16 발행 MuCell 미세발포 사례 후속",
+      "headline": "우진플라임, IPF Japan 후속 Super-Foam 일본 견적 협의…세미나 30여 명",
+      "source_label": "뉴스핌, 2026-12-21",
+      "source_url": "https://www.newspim.com/news/view/20261221000085",
+      "detail": "질소 저압 미세발포로 보압을 생략하며, 계약·정량 성과는 공개되지 않았다.",
+      "certainty": "[2차 인용]",
       "sl_label": "기회",
-      "sl_text": "기준이 정비되면 질량균형 재생 PC·ABS 국내 공급이 넓어져, 렌즈·하우징 재생원료 대응 경로가 생긴다."
+      "sl_text": "MuCell 외 국산 물리발포 대안이 생겨 하우징 싱크·휨 비교 시사출과 비용 협상 근거가 된다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-21-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-22-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
