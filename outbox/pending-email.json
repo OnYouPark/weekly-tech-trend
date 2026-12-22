@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-22",
-  "slug": "2026-12-22-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-22",
+  "date": "2026-12-23",
+  "slug": "2026-12-23-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-23",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-12-10 발행 제조기업 보안점검 추진 보도 후속",
-      "headline": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…2개 반이 4개 분야 점검",
-      "source_label": "산업통상부, 2026-12-21",
-      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172569/view?mno=&pageIndex=1",
-      "detail": "핵심기술 보유기업과 주요 협력사가 자체 점검 후 자문단 현장 점검을 받는다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-12-22 발행 Dragos AI 공격 자동화 분석 후속",
+      "headline": "Ivanti, AI 자동화 공격에 ITSM 클라우드 전면 중단…고객 환경 최소 1곳 침해",
+      "source_label": "SecurityWeek, 2026-12-22",
+      "source_url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "detail": "공격자는 고객의 연동 자격증명 DB에 접근했고, Ivanti는 제로데이가 쓰이지 않았다고 밝혔다.",
+      "certainty": "[2차 인용]",
       "sl_label": "리스크",
-      "sl_text": "협력사로 점검받을 수 있으나 제어망 항목이 없어 라인 망 분리·복구 절차는 자체 증빙해야 한다."
+      "sl_text": "계정 시스템과 연동된 SaaS 앱의 권한·시크릿을 연휴 전에 점검해야 한다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-21 발행 아틀라스 HMGMA 시범 후속",
-      "headline": "기아, CES 2027서 아틀라스 물류 투입·이지스왑 상용화 전략 예고…PBV 콘셉트카 4종",
-      "source_label": "PR Newswire(기아 배포), 2026-12-21",
-      "source_url": "https://www.prnewswire.com/apac/news-releases/kia-to-unveil-vision-for-future-mobility-at-ces-2027-302972203.html",
-      "detail": "아틀라스 물류 용도 공개는 처음이며 발표일 현대차 주가는 15.23% 올랐다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "차체 교체형 PBV의 램프 장착 위치와 탈착 내구·방수·조사각 기준이 새 협의 항목이 된다."
+      "field_note": "2026-12-22 발행 UBTECH Thinker-RSI 후속",
+      "headline": "Figure, 휴머노이드 400대 강화학습 시설 'The Loop' 공개…5분마다 정책 갱신",
+      "source_label": "Figure, 2026-12-22",
+      "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "detail": "성공·실패 경험으로 모델을 미세조정해 OTA로 재배포하며 성공률은 공개하지 않았다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "변곡점",
+      "sl_text": "운영 중 성능이 바뀌는 로봇은 정책 버전 고정·재검증 조건이 도입 계약의 핵심이 된다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-15 발행 M.AX AI 팩토리 정책 후속",
-      "headline": "과기정통부, 피지컬 AI 데이터 가이드라인 초안…'모두의 AI 공장장' 22곳 진단",
-      "source_label": "대한민국 정책브리핑, 2026-12-21",
-      "source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978434",
-      "detail": "로봇 대수·적용 구간 진단은 2027년 스마트공장 지원사업과 연계된다.",
-      "certainty": "[공식 발표]",
+      "field_note": "2026-12-22 발행 피지컬 AI 데이터 가이드라인 후속",
+      "headline": "2027년 경제정책방향, 피지컬 AI 실증에 5,000억 원 투입",
+      "source_label": "대한민국 정책브리핑, 2026-12-22",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978499",
+      "detail": "공정 AI 성과를 유사 공정·공급망으로 넓혀 2030년 AI 팩토리 500개를 보급한다.",
+      "certainty": "[2차 인용]",
       "sl_label": "기회",
-      "sl_text": "협력사 진단·구축 지원과 2027년 앵커기업 과제를 묶어 사출·조립 셀 실증을 추진할 수 있다."
+      "sl_text": "헤드램프 AI팩토리 과제 모델을 타 라인·협력사로 넓히는 후속 과제를 2027년 공모에 맞춰 기획할 수 있다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-16 발행 MuCell 미세발포 사례 후속",
-      "headline": "우진플라임, IPF Japan 후속 Super-Foam 일본 견적 협의…세미나 30여 명",
-      "source_label": "뉴스핌, 2026-12-21",
-      "source_url": "https://www.newspim.com/news/view/20261221000085",
-      "detail": "질소 저압 미세발포로 보압을 생략하며, 계약·정량 성과는 공개되지 않았다.",
+      "field_note": "2026-12-10 발행 순환경제 기본계획·재생원료 인증제 후속",
+      "headline": "ICIS, 미국 재생 PP 프리미엄 115%→55%…2027년 rPP 증설 일부 축소·취소",
+      "source_label": "PlasticsToday, 2026-12-21",
+      "source_url": "https://www.plasticstoday.com/materials/recycled-resin-markets-reset-for-2027",
+      "detail": "버진 가격 상승에 따른 상대 변화로, rPP 수요는 12월에도 약했다.",
       "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "MuCell 외 국산 물리발포 대안이 생겨 하우징 싱크·휨 비교 시사출과 비용 협상 근거가 된다."
+      "sl_label": "리스크",
+      "sl_text": "재생원료 요구가 커지면 자동차용 rPP가 부족할 수 있어 비외관 부품 승인을 앞당겨야 한다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-22-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-23-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
