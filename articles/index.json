@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "slug": "2026-12-23-production",
+      "title": "생산기술 신규기술 브리핑 - 2026년 12월 4주차",
+      "date": "2026-12-23",
+      "type": "production",
+      "period": "2026년 12월 4주차",
+      "tags": [
+        "Atlas HMGMA",
+        "MHS",
+        "π1",
+        "ENCY Hyper 3",
+        "휴머노이드 표준체계",
+        "LAPEROS LCP",
+        "마쓰이 GSJ",
+        "우진플라임 Super-Foam"
+      ],
+      "summary": "사출은 성탄 직전 주간으로 사출기 업체의 신규 발표가 없는 가운데 다이셀이 금속 인서트 EV 부품용으로 구리 인서트 히트쇼크 수명이 PPS보다 길고 0.3 mm 유동 길이가 PPS의 3배 이상인 LCP를 개발했고, 마쓰이제작소는 제습건조기 재생 배기 속 수지 기화 성분을 냉각·필터로 포집해 이물 발생원을 줄이는 GSJ 제품 페이지를 공개했으며, 우진플라임은 IPF 출품 물리발포·레이어 사출기로 일본 견적 협의에 들어감. 로봇은 Boston Dynamics가 현대차 HMGMA 시험 셀에서 Atlas의 MES 연동 부품 서열 완료율 98%와 약 20분당 1회 개입을 밝히면서 처리량은 라인 요구의 절반인 시간당 약 30개라고 공개했고, Arm·Anthropic은 AI 에이전트와 설비를 잇는 규격 MHS를 로봇·산업자동화로 넓혀 Universal Robots가 PolyScope X 에이전트 제어 옵션 계획을 내놨으며, Physical Intelligence π1은 학습에 없던 FANUC CRX-30iA에서 제로샷 과제 진척률 96%를 냈고, 중국은 휴머노이드 표준체계 지침과 로봇 식별코드 국가표준을 확정함"
+    },
+    {
       "slug": "2026-12-23-daily-brief",
       "title": "제조업 기술 트렌드 일일 브리핑 - 2026년 12월 23일",
       "date": "2026-12-23",
