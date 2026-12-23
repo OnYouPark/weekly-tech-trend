@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-23",
-  "slug": "2026-12-23-daily-brief",
-  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-23",
+  "date": "2026-12-24",
+  "slug": "2026-12-24-daily-brief",
+  "subject": "[일일 브리핑] 제조업 기술 트렌드 - 2026-12-24",
   "mode_notice": "",
   "fields": [
     {
       "field": "스마트제조·자동화",
-      "field_note": "2026-12-22 발행 Dragos AI 공격 자동화 분석 후속",
-      "headline": "Ivanti, AI 자동화 공격에 ITSM 클라우드 전면 중단…고객 환경 최소 1곳 침해",
-      "source_label": "SecurityWeek, 2026-12-22",
-      "source_url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "detail": "공격자는 고객의 연동 자격증명 DB에 접근했고, Ivanti는 제로데이가 쓰이지 않았다고 밝혔다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "리스크",
-      "sl_text": "계정 시스템과 연동된 SaaS 앱의 권한·시크릿을 연휴 전에 점검해야 한다."
+      "field_note": "2026-12-15 발행 주간 종합 '실행 전 검증 계층' 후속",
+      "headline": "ETRI, 제조 피지컬 AI 기술보고서 ISO/TR 26773 주도…2027년 말 발간",
+      "source_label": "ETRI, 2026-12-23",
+      "source_url": "https://www.etri.re.kr/kor/bbs/view.etri?b_board_id=ETRI06&b_idx=19896&nowPage=1",
+      "detail": "AI 행동의 디지털 트윈 사전 검증과 AI·트윈·설비 연동 체계를 다룬다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "기회",
+      "sl_text": "AI 조건 변경 과제를 ISO 23247 구조와 트윈 검증·승인 절차로 설계하면 거점 확산이 쉬워진다."
     },
     {
       "field": "로보틱스·모빌리티",
-      "field_note": "2026-12-22 발행 UBTECH Thinker-RSI 후속",
-      "headline": "Figure, 휴머노이드 400대 강화학습 시설 'The Loop' 공개…5분마다 정책 갱신",
-      "source_label": "Figure, 2026-12-22",
-      "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-      "detail": "성공·실패 경험으로 모델을 미세조정해 OTA로 재배포하며 성공률은 공개하지 않았다.",
+      "field_note": "2026-12-23 발행 피지컬 AI 실증 5,000억 원·대구 제조AI 확산센터 후속",
+      "headline": "산업부 AI로봇 신속육성 전략, 공공구매 1,400대·3,100억 원…대구 1조 2,000억 원 투자 MOU",
+      "source_label": "산업통상부, 2026-12-23",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view?pageIndex=1",
+      "detail": "장관이 에스엘 성서공장의 이동형 양팔로봇 조립 실증을 점검했다.",
       "certainty": "[공식 발표]",
-      "sl_label": "변곡점",
-      "sl_text": "운영 중 성능이 바뀌는 로봇은 정책 버전 고정·재검증 조건이 도입 계약의 핵심이 된다."
+      "sl_label": "기회",
+      "sl_text": "정부 사례가 된 성서공장 실증을 2027년 실증·구매보조(809억 원)로 확산할 여지가 생겼다."
     },
     {
       "field": "AI·디지털전환",
-      "field_note": "2026-12-22 발행 피지컬 AI 데이터 가이드라인 후속",
-      "headline": "2027년 경제정책방향, 피지컬 AI 실증에 5,000억 원 투입",
-      "source_label": "대한민국 정책브리핑, 2026-12-22",
-      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978499",
-      "detail": "공정 AI 성과를 유사 공정·공급망으로 넓혀 2030년 AI 팩토리 500개를 보급한다.",
-      "certainty": "[2차 인용]",
-      "sl_label": "기회",
-      "sl_text": "헤드램프 AI팩토리 과제 모델을 타 라인·협력사로 넓히는 후속 과제를 2027년 공모에 맞춰 기획할 수 있다."
+      "field_note": "",
+      "headline": "Mujin, 1억 6,800만 달러 추가 조달…덴소 지분 참여, 디지털 트윈 OS 확대",
+      "source_label": "Mujin, 2026-12-22",
+      "source_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "detail": "MujinOS는 로봇·반송설비·자동창고를 하나의 디지털 트윈으로 묶어 협조 운영한다.",
+      "certainty": "[공식 발표]",
+      "sl_label": "변곡점",
+      "sl_text": "로봇 OS가 MES 작업 배정과 겹쳐, 작업지시와 동작 계획의 소유 경계를 먼저 정해야 한다."
     },
     {
       "field": "금형·사출 기술",
-      "field_note": "2026-12-10 발행 순환경제 기본계획·재생원료 인증제 후속",
-      "headline": "ICIS, 미국 재생 PP 프리미엄 115%→55%…2027년 rPP 증설 일부 축소·취소",
-      "source_label": "PlasticsToday, 2026-12-21",
-      "source_url": "https://www.plasticstoday.com/materials/recycled-resin-markets-reset-for-2027",
-      "detail": "버진 가격 상승에 따른 상대 변화로, rPP 수요는 12월에도 약했다.",
+      "field_note": "",
+      "headline": "후지다이스, 금형 사상 CBN 공구를 초경으로 바꿔 공작물 공구비 66% 절감",
+      "source_label": "金型しんぶんONLINE, 2026-12-23",
+      "source_url": "https://kanagata-shimbun.com/202612_innovation_vol16_hujidaice/",
+      "detail": "가공 조건·공구 경로는 그대로 두고 공구만 바꿨고, 라인 전체로는 50% 이상 줄었다.",
       "certainty": "[2차 인용]",
-      "sl_label": "리스크",
-      "sl_text": "재생원료 요구가 커지면 자동차용 rPP가 부족할 수 있어 비외관 부품 승인을 앞당겨야 한다."
+      "sl_label": "기회",
+      "sl_text": "렌즈·베젤 금형 인서트의 비광학면부터 동일 CAM 패스로 초경 치환을 시험해 공구비를 줄일 수 있다."
     }
   ],
-  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-23-daily-brief",
+  "article_url": "https://onyoupark.github.io/weekly-tech-trend/article.html?slug=2026-12-24-daily-brief",
   "site_url": "https://onyoupark.github.io/weekly-tech-trend/"
 }
