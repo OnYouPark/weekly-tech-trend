@@ -48,10 +48,10 @@
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
 
   <link rel="stylesheet" href="./assets/style.css">
-  <link rel="stylesheet" href="./assets/board.css">
+  <link rel="stylesheet" href="./assets/board.css?v=20261223">
 </head>
 <body>
-  <main class="wrap wrap--list">
+  <div class="wrap board-wrap board-wrap--head">
     <header class="site-header">
       <div class="site-header__main">
         <h1 class="site-title"><a href="./index.html">Weekly Tech Trend Analyst</a></h1>
@@ -79,16 +79,24 @@
       </div>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환">🌙</button>
     </header>
+  </div>
 
-    <header class="list-intro">
-      <h1 class="list-intro__title">기술 판단 보드</h1>
-      <p class="list-intro__subtitle">WTT에 모은 기술 동향을 “지금 무엇을 할 것인가”로 바꿔 매월 정리합니다.</p>
-    </header>
-
-    <div id="board" class="board" aria-live="polite"><p class="notice">보드를 불러오는 중입니다…</p></div>
-
+  <main id="board" class="board">
+    <section class="board__hero">
+      <div class="board-wrap board__hero-in">
+        <div class="board__intro">
+          <h1>기술 판단 보드</h1>
+          <p id="board-lead">보드를 불러오는 중입니다…</p>
+          <p id="board-meta" class="board__meta"></p>
+        </div>
+        <div id="board-top"></div>
+      </div>
+    </section>
+    <div id="board-body"></div>
     <noscript><p class="notice">이 페이지는 JavaScript가 필요합니다.</p></noscript>
+  </main>
 
+  <div class="wrap board-wrap board-wrap--foot">
     <footer class="site-footer">
       <p>
         Powered by Claude × GitHub Pages
@@ -101,7 +109,7 @@
         </a>
       </p>
     </footer>
-  </main>
+  </div>
 
   <script>
     /* 테마 토글 */
@@ -130,7 +138,7 @@
     })();
   </script>
 
-  <script src="./assets/board.js"></script>
+  <script src="./assets/board.js?v=20261223"></script>
 
   <script src="./assets/nav.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="7d8b07b6-b3b4-4427-8046-96f30f6761b3"></script>

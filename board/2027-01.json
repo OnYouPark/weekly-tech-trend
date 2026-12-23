@@ -8,9 +8,9 @@
   "to": "2026-12-22"
  },
  "top": [
+  "grant",
   "ot",
-  "cooling",
-  "grant"
+  "cooling"
  ],
  "areas": [
   {
@@ -83,7 +83,13 @@
    "signal": "동종 자동차 부품에서 냉각 기록으로 불량을 줄인 수치가 공개될 때",
    "mentions": 41,
    "mentionShare": 20,
-   "keywords": "냉각수|냉각 ?회로"
+   "keywords": "냉각수|냉각 ?회로",
+   "figure": {
+    "value": "1년 0건",
+    "label": "냉각 문제로 멈춘 라인 (적용 공장 1곳)"
+   },
+   "tag": "2주",
+   "urgent": false
   },
   {
    "id": "cavity",
@@ -127,7 +133,11 @@
    "signal": "자동 보정 기능의 불량률 개선 수치나 자동차 부품 사례가 공개될 때",
    "mentions": 31,
    "mentionShare": 15,
-   "keywords": "캐비티 ?압|금형 ?내압"
+   "keywords": "캐비티 ?압|금형 ?내압",
+   "figure": {
+    "value": "2개사",
+    "label": "압력 감시를 성형기 기능으로 낸 업체"
+   }
   },
   {
    "id": "servo",
@@ -162,7 +172,11 @@
    "signal": "국내 업체의 개조 사례나 자동차 부품 실측치가 공개될 때",
    "mentions": 1,
    "mentionShare": 0,
-   "keywords": "서보 ?펌프"
+   "keywords": "서보 ?펌프",
+   "figure": {
+    "value": "56.3%",
+    "label": "시간당 전력 감소 (실성형 1건)"
+   }
   },
   {
    "id": "synth",
@@ -197,7 +211,11 @@
    "signal": "사출 투명·광택 부품의 검출률이 공개될 때",
    "mentions": 46,
    "mentionShare": 22,
-   "keywords": "합성 ?데이터|결함 ?이미지"
+   "keywords": "합성 ?데이터|결함 ?이미지",
+   "figure": {
+    "value": "3개월 → 2주",
+    "label": "신제품 검사 모델 개발 기간 (업체 발표)"
+   }
   },
   {
    "id": "ot",
@@ -241,7 +259,13 @@
    "signal": "정부 점검표 세부 항목이 공개될 때",
    "mentions": 55,
    "mentionShare": 27,
-   "keywords": "OT ?보안|랜섬웨어|사이버 ?공격|IEC 62443"
+   "keywords": "OT ?보안|랜섬웨어|사이버 ?공격|IEC 62443",
+   "figure": {
+    "value": "87시간",
+    "label": "15개 공장이 모두 다시 돌기까지"
+   },
+   "tag": "반나절",
+   "urgent": false
   },
   {
    "id": "recheck",
@@ -276,7 +300,11 @@
    "signal": "누락 감소 수치가 공개된 조립 사례가 나올 때",
    "mentions": 19,
    "mentionShare": 9,
-   "keywords": "재검사|누락.{0,10}(검사|검출)|체결.{0,8}(검사|검증|확인)"
+   "keywords": "재검사|누락.{0,10}(검사|검출)|체결.{0,8}(검사|검증|확인)",
+   "figure": {
+    "value": "94곳",
+    "label": "작업자 확인 뒤 카메라로 다시 보는 조립부"
+   }
   },
   {
    "id": "force",
@@ -320,7 +348,11 @@
    "signal": "내장 힘제어의 분해능이 공식 사양으로 나올 때",
    "mentions": 31,
    "mentionShare": 15,
-   "keywords": "힘 ?제어|힘[-·]토크|힘센서"
+   "keywords": "힘 ?제어|힘[-·]토크|힘센서",
+   "figure": {
+    "value": "2개사",
+    "label": "힘제어를 로봇에 내장한 업체"
+   }
   },
   {
    "id": "modrobot",
@@ -355,7 +387,11 @@
    "signal": "완성차가 로봇 장착용 부품 요구 기준을 제시할 때",
    "mentions": 23,
    "mentionShare": 11,
-   "keywords": "의장.{0,20}자동화|파지 ?기준|자동화율"
+   "keywords": "의장.{0,20}자동화|파지 ?기준|자동화율",
+   "figure": {
+    "value": "43.3%",
+    "label": "울산 EV공장 조립 자동화율 (다른 공장 약 20%)"
+   }
   },
   {
    "id": "foam",
@@ -390,7 +426,11 @@
    "signal": "노출 외관 부품의 양산 적용이 확인될 때",
    "mentions": 13,
    "mentionShare": 6,
-   "keywords": "미세발포|MuCell|물리발포"
+   "keywords": "미세발포|MuCell|물리발포",
+   "figure": {
+    "value": "36초 → 26초",
+    "label": "ABS 시편의 성형 사이클"
+   }
   },
   {
    "id": "pur",
@@ -425,7 +465,11 @@
    "signal": "투명 외장 부품의 내후 시험 결과나 양산 적용이 공개될 때",
    "mentions": 14,
    "mentionShare": 7,
-   "keywords": "clearmelt|ColorForm|인몰드.{0,6}(PUR|폴리우레탄|코팅)|도장 ?대체"
+   "keywords": "clearmelt|ColorForm|인몰드.{0,6}(PUR|폴리우레탄|코팅)|도장 ?대체",
+   "figure": {
+    "value": "최대 60%",
+    "label": "도장 대비 CO2 감축 (업체 주장)"
+   }
   },
   {
    "id": "recycle",
@@ -460,7 +504,11 @@
    "signal": "보정 효과 수치가 공개될 때",
    "mentions": 50,
    "mentionShare": 24,
-   "keywords": "재생재|재생 ?수지|PCR|재생 ?폴리"
+   "keywords": "재생재|재생 ?수지|PCR|재생 ?폴리",
+   "figure": {
+    "value": "미공개",
+    "label": "자동 보정의 실제 효과"
+   }
   },
   {
    "id": "am",
@@ -494,7 +542,11 @@
    "signal": "광학·경면용 적층 인서트의 연마 자료가 공개될 때",
    "mentions": 83,
    "mentionShare": 40,
-   "keywords": "적층.{0,12}(인서트|금형)|컨포멀"
+   "keywords": "적층.{0,12}(인서트|금형)|컨포멀",
+   "figure": {
+    "value": "약 30%",
+    "label": "예상 금형 납기 단축 (업체 추정)"
+   }
   },
   {
    "id": "cell",
@@ -538,7 +590,11 @@
    "signal": "다품종 사출 라인의 가동률이 공개될 때",
    "mentions": 20,
    "mentionShare": 10,
-   "keywords": "게이트컷|무인 ?(셀|생산)|통합 ?(자동화 )?셀"
+   "keywords": "게이트컷|무인 ?(셀|생산)|통합 ?(자동화 )?셀",
+   "figure": {
+    "value": "연 400만 개",
+    "label": "사출기 3대 라인의 최대 생산량"
+   }
   },
   {
    "id": "qmc",
@@ -573,7 +629,11 @@
    "signal": "판매 개시나 고객 적용 결과가 공개될 때",
    "mentions": 24,
    "mentionShare": 12,
-   "keywords": "금형 ?교[환체]"
+   "keywords": "금형 ?교[환체]",
+   "figure": {
+    "value": "±0.5 mm",
+    "label": "티칭 없는 도킹 정밀도 (업체 발표)"
+   }
   },
   {
    "id": "vc",
@@ -609,7 +669,11 @@
    "signal": "제3자 셀에서 가상과 실측의 차이가 공개될 때",
    "mentions": 81,
    "mentionShare": 39,
-   "keywords": "가상 ?시운전"
+   "keywords": "가상 ?시운전",
+   "figure": {
+    "value": "최대 80%",
+    "label": "시운전 시간 단축 (업체 제시)"
+   }
   },
   {
    "id": "amr",
@@ -644,7 +708,11 @@
    "signal": "주요 이동로봇 업체가 지원 제품을 발표할 때",
    "mentions": 27,
    "mentionShare": 13,
-   "keywords": "ISO 21423|VDA 5050"
+   "keywords": "ISO 21423|VDA 5050",
+   "figure": {
+    "value": "ISO 21423",
+    "label": "2026년 발행된 이동로봇 통신 표준"
+   }
   },
   {
    "id": "aas",
@@ -679,7 +747,11 @@
    "signal": "현장 기기용 규격이 확정되고 인증 제품이 나올 때",
    "mentions": 95,
    "mentionShare": 46,
-   "keywords": "AAS|자산관리셸|OPC UA"
+   "keywords": "AAS|자산관리셸|OPC UA",
+   "figure": {
+    "value": "검토안",
+    "label": "현장 기기용 통신 규격의 현재 단계"
+   }
   },
   {
    "id": "grant",
@@ -714,7 +786,13 @@
    "signal": "추가 모집이나 유형별 세부 공고가 나올 때",
    "mentions": 53,
    "mentionShare": 26,
-   "keywords": "스마트공장"
+   "keywords": "스마트공장",
+   "figure": {
+    "value": "최대 60%",
+    "label": "사업비 지원 비율 (과제당 18억 원 한도)"
+   },
+   "tag": "1월 6일 접수 마감",
+   "urgent": true
   },
   {
    "id": "humanoid",
@@ -750,7 +828,11 @@
    "signal": "8시간 이상 연속 운전 결과가 시도 횟수와 함께 공개될 때",
    "mentions": 197,
    "mentionShare": 95,
-   "keywords": "휴머노이드"
+   "keywords": "휴머노이드",
+   "figure": {
+    "value": "206 / 207",
+    "label": "65분 포장 시험의 성공 개수"
+   }
   },
   {
    "id": "vla",
@@ -793,7 +875,11 @@
    "signal": "제공 조건과 안전 적용 범위가 공식 문서로 나올 때",
    "mentions": 66,
    "mentionShare": 32,
-   "keywords": "VLA|모방학습|로봇 파운데이션"
+   "keywords": "VLA|모방학습|로봇 파운데이션",
+   "figure": {
+    "value": "미공개",
+    "label": "작업 성공률과 사이클 시간"
+   }
   },
   {
    "id": "loop",
@@ -827,7 +913,11 @@
    "signal": "검출률·과검률 또는 자동차 부품 적용이 공개될 때",
    "mentions": 8,
    "mentionShare": 4,
-   "keywords": "Krevera|비전 ?폐루프"
+   "keywords": "Krevera|비전 ?폐루프",
+   "figure": {
+    "value": "약 86대",
+    "label": "설치 대수 (대부분 계열 공장)"
+   }
   },
   {
    "id": "agent",
@@ -861,7 +951,11 @@
    "signal": "국내 도입 기업의 측정 조건이 공개될 때",
    "mentions": 122,
    "mentionShare": 59,
-   "keywords": "AI ?에이전트|에이전틱"
+   "keywords": "AI ?에이전트|에이전틱",
+   "figure": {
+    "value": "3–4시간 → 수 분",
+    "label": "생산계획 수립 시간 (업체 설명)"
+   }
   }
  ],
  "changes": [
