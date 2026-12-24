@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>기술 자료 창구 | Weekly Tech Trend Analyst</title>
+
+  <!-- SEO -->
+  <meta name="description" content="현장 문제별로 맞는 제조 기술, 적용 사례, 한계를 찾아 문서에 붙여 쓰는 자료 창구입니다." />
+  <meta name="keywords" content="생산기술, 사출성형, 로봇제조, 제조업, 자동화, 스마트제조" />
+  <meta name="author" content="Onyou Park" />
+  <link rel="canonical" href="https://onyoupark.github.io/weekly-tech-trend/desk.html" />
+  <meta name="theme-color" content="#1a3a6b" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Weekly Tech Trend Analyst" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="기술 자료 창구 | Weekly Tech Trend Analyst" />
+  <meta property="og:description" content="현장 문제별로 맞는 제조 기술, 적용 사례, 한계를 찾아 문서에 붙여 쓰는 자료 창구입니다." />
+  <meta property="og:url" content="https://onyoupark.github.io/weekly-tech-trend/desk.html" />
+  <meta property="og:image" content="https://onyoupark.github.io/weekly-tech-trend/assets/og-image.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/svg+xml" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="기술 자료 창구 | Weekly Tech Trend Analyst" />
+  <meta name="twitter:description" content="현장 문제별로 맞는 제조 기술, 적용 사례, 한계를 찾아 문서에 붙여 쓰는 자료 창구입니다." />
+  <meta name="twitter:image" content="https://onyoupark.github.io/weekly-tech-trend/assets/og-image.svg" />
+
+  <script>
+    /* FOUC 방지: 본문 렌더 이전에 테마 즉시 적용 */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/board.css?v=20261223">
+  <link rel="stylesheet" href="./assets/desk.css?v=20261224">
+</head>
+<body>
+  <div class="wrap board-wrap board-wrap--head">
+    <header class="site-header">
+      <div class="site-header__main">
+        <h1 class="site-title"><a href="./index.html">Weekly Tech Trend Analyst</a></h1>
+        <p class="site-subtitle">주간 기술 트렌드 분석</p>
+        <nav class="site-nav" aria-label="사이트 네비게이션">
+          <a class="site-nav__link" href="./index.html">일일 브리핑</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <a class="site-nav__link" href="./weekly.html">주간 브리핑</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <a class="site-nav__link" href="./monthly.html">월간 브리핑</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <a class="site-nav__link" href="./explore.html">탐색</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <a class="site-nav__link" href="./board.html">판단 보드</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <a class="site-nav__link is-active" href="./desk.html" aria-current="page">자료 창구</a>
+          <span class="site-nav__sep" aria-hidden="true">·</span>
+          <div class="nav-dropdown" data-nav-dropdown>
+            <button class="site-nav__link nav-dropdown__trigger" type="button" id="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-panel">심층 리포트<span class="nav-dropdown__caret" aria-hidden="true">▾</span></button>
+            <ul class="nav-dropdown__panel" id="nav-dropdown-panel">
+              <li><a class="nav-dropdown__item" href="./china.html">중국 제조 동향</a></li>
+              <li><a class="nav-dropdown__item" href="./production.html">생산기술 브리핑</a></li>
+              <li><a class="nav-dropdown__item" href="./exhibition.html">글로벌 전시회 리포트</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환">🌙</button>
+    </header>
+  </div>
+
+  <main class="desk">
+<section class="hero"><div class="board-wrap">
+  <div><h1>기술 자료 창구</h1><p id="intro">현장 문제를 고르면 맞는 기술과 사례, 한계가 나옵니다. 담아서 문서에 붙여 쓰세요.</p></div>
+  <div><form class="find" id="find" role="search"><input id="q" type="search" aria-label="사례 검색" placeholder="기술, 업체, 공정으로 검색" autocomplete="off"><button>검색</button></form>
+  <p class="hints" id="hints"></p></div>
+</div></section>
+<div class="board-wrap main">
+  <nav aria-label="현장 문제"><div class="nav-list" id="nav"></div><label class="nav-pick"><b>현장 문제</b><select id="navsel"></select></label></nav>
+  <section id="view" aria-live="polite"><p>자료를 불러오는 중입니다.</p></section>
+  <aside class="side" aria-label="담은 자료">
+    <h2 id="count">담은 자료</h2><p id="empty">사례 옆의 ‘담기’를 누르면 여기에 문안이 만들어집니다.</p>
+    <ul class="picks" id="picks"></ul>
+    <div class="forms" id="forms" role="group" aria-label="문서 형식"></div>
+    <button class="copy on" id="copy">문안 복사</button>
+    <div class="draft" id="draft" tabindex="0" aria-label="문안 미리보기"></div>
+  </aside>
+</div>
+<p class="board-wrap note" id="note"></p>
+<div id="toast" role="status" hidden></div>
+<noscript><p class="notice">이 페이지는 JavaScript가 필요합니다.</p></noscript>
+  </main>
+
+  <div class="wrap board-wrap board-wrap--foot">
+    <footer class="site-footer">
+      <p>
+        Powered by Claude × GitHub Pages
+        <span class="footer-divider" aria-hidden="true"> · </span>
+        <a href="https://cloud.umami.is/share/R5uZwbXw1ma5i1rm"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="footer-stats-link">
+          📊 사이트 통계
+        </a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    /* 테마 토글 */
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+
+      function updateIcon() {
+        var current = document.documentElement.getAttribute('data-theme') || 'light';
+        btn.textContent = current === 'dark' ? '☀' : '🌙';
+        btn.setAttribute(
+          'aria-label',
+          current === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'
+        );
+      }
+
+      updateIcon();
+
+      btn.addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-theme') || 'light';
+        var next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        updateIcon();
+      });
+    })();
+  </script>
+
+  <script src="./assets/desk.js?v=20261224"></script>
+
+  <script src="./assets/nav.js"></script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="7d8b07b6-b3b4-4427-8046-96f30f6761b3"></script>
+</body>
+</html>

@@ -1,0 +1,1109 @@
+{
+ "meta": {
+  "count": 324,
+  "from": "2026-07-15",
+  "to": "2026-12-23"
+ },
+ "problems": [
+  {
+   "id": "cycle",
+   "group": "성형",
+   "name": "사이클타임 단축",
+   "gist": "냉각시간의 비중부터 확인하고, 그다음에 공법을 고른다",
+   "q": "사이클",
+   "ways": [
+    {
+     "when": "냉각이 사이클의 대부분이고 특정 부위만 늦게 식는다",
+     "go": "냉각회로를 바꾼다",
+     "cases": [
+      "conformal"
+     ]
+    },
+    {
+     "when": "두꺼운 부위의 보압·냉각이 길고 외관 비노출 부품이다",
+     "go": "재료 양과 보압을 줄인다",
+     "cases": [
+      "foam"
+     ]
+    },
+    {
+     "when": "금형 가열·냉각이나 게이트 때문에 기다린다",
+     "go": "기다리는 공정을 없앤다",
+     "cases": [
+      "gloss",
+      "pinless"
+     ]
+    }
+   ],
+   "test": {
+    "id": "foam",
+    "action": "외관 비노출 부품 1종으로 효과를 추정한다",
+    "steps": [
+     "중량·휨이 과제인 비노출 부품 1종을 고른다.",
+     "업체에 두께, 수지, 가스 종류별 자료와 가열 시간을 포함한 사이클을 요청한다.",
+     "해석으로 중량과 휨 변화를 먼저 비교한다."
+    ],
+    "pass": "가열·냉각 시간을 포함해도 사이클이 늘지 않고, 강도 기준을 충족한다.",
+    "effort": "업체 자료 요청과 해석 1건"
+   }
+  },
+  {
+   "id": "size",
+   "group": "성형",
+   "name": "치수·휨 산포 개선",
+   "gist": "성형조건을 고치기 전에 냉각수와 재료 중 무엇이 변했는지 가른다",
+   "q": "치수",
+   "ways": [
+    {
+     "when": "시간대나 옆 설비 가동에 따라 달라진다",
+     "go": "냉각수 상태를 기록한다",
+     "cases": [
+      "cooling",
+      "flowmeter",
+      "flowloop"
+     ]
+    },
+    {
+     "when": "같은 샷에서 캐비티마다 다르다",
+     "go": "캐비티별 충전을 본다",
+     "cases": [
+      "cavity"
+     ]
+    },
+    {
+     "when": "재료 로트가 바뀔 때 달라진다",
+     "go": "중량이나 압력으로 보정한다",
+     "cases": [
+      "weight"
+     ]
+    }
+   ],
+   "test": {
+    "id": "cooling",
+    "action": "금형 1벌에서 2주간 냉각수를 기록한다",
+    "steps": [
+     "치수나 변형 불량이 반복되는 금형 1벌을 고른다.",
+     "회로 입·출구 온도, 유량, 압력을 샷 시각과 함께 2주간 기록한다.",
+     "같은 기간의 치수 측정값과 시간축을 맞춰 비교한다."
+    ],
+    "pass": "기록 누락 5% 미만이고, 치수가 벗어난 로트마다 당시 냉각 상태를 조회할 수 있다.",
+    "effort": "금형 1벌, 유량·온도·압력 센서와 기록기. 비용은 견적 필요"
+   }
+  },
+  {
+   "id": "surface",
+   "group": "성형",
+   "name": "외관 불량·도장 공정 저감",
+   "gist": "도장을 없앨 부품과 외관 불량을 줄일 부품을 나눠서 본다",
+   "q": "외관",
+   "ways": [
+    {
+     "when": "도장·코팅 공정 자체를 없애고 싶다",
+     "go": "금형 안에서 표면을 만든다",
+     "cases": [
+      "pur",
+      "gloss",
+      "film"
+     ]
+    },
+    {
+     "when": "은줄·웰드라인·싱크가 반복된다",
+     "go": "매 샷 판정과 조건 이력을 묶는다",
+     "cases": [
+      "loop"
+     ]
+    }
+   ],
+   "test": {
+    "id": "pur",
+    "action": "업체에 내후·내열 자료를 요청한다",
+    "steps": [
+     "적용 후보를 불투명 외장과 투명 부품으로 나눈다.",
+     "내열 상한, 촉진 내후 시험 시간과 색차, 마모 후 흐림도, 보수 방법을 질의한다.",
+     "현행 코팅의 부품당 원가와 불량률을 같은 기준으로 정리한다."
+    ],
+    "pass": "업체 자료가 사내 내후·내열 시험 기준을 충족하면 시편 시험으로 넘어간다.",
+    "effort": "업체 2–3곳 질의서"
+   }
+  },
+  {
+   "id": "clear",
+   "group": "성형",
+   "name": "투명·두꺼운 부품 품질 개선",
+   "gist": "내부 응력 문제인지 살두께 문제인지 먼저 가른다",
+   "q": "투명",
+   "ways": [
+    {
+     "when": "뿌옇거나 빛이 왜곡된다",
+     "go": "금형온도로 응력을 낮춘다",
+     "cases": [
+      "vario"
+     ]
+    },
+    {
+     "when": "살이 두꺼워 수축하거나 오래 걸린다",
+     "go": "두꺼운 성형용 게이트를 본다",
+     "cases": [
+      "thick"
+     ]
+    },
+    {
+     "when": "게이트 핀 자국이 문제다",
+     "go": "핀 없는 게이트를 본다",
+     "cases": [
+      "pinless"
+     ]
+    }
+   ],
+   "test": null
+  },
+  {
+   "id": "weld",
+   "group": "성형",
+   "name": "용착·접합 품질 안정화",
+   "gist": "부품 휨을 줄일지, 접합 설비가 휨을 받아 줄지 정한다",
+   "q": "용착",
+   "ways": [
+    {
+     "when": "부품이 휘어 밀착되지 않는다",
+     "go": "설비가 휨에 맞추게 한다",
+     "cases": [
+      "robomerge"
+     ]
+    },
+    {
+     "when": "레이저가 재료를 잘 통과하지 못한다",
+     "go": "투과율이 높은 소재를 본다",
+     "cases": [
+      "laser"
+     ]
+    }
+   ],
+   "test": null
+  },
+  {
+   "id": "recycle",
+   "group": "성형",
+   "name": "재생재 사용 확대",
+   "gist": "자동 보정 기능을 비교하기 전에 우리 재생재의 로트 편차부터 잰다",
+   "q": "재생",
+   "ways": [
+    {
+     "when": "로트마다 점도가 달라 조건이 흔들린다",
+     "go": "설비 보정 기능을 비교한다",
+     "cases": [
+      "recycle",
+      "weight"
+     ]
+    },
+    {
+     "when": "사내 스크랩을 바로 다시 쓰고 싶다",
+     "go": "셀 안에서 분쇄해 넣는다",
+     "cases": [
+      "regrind"
+     ]
+    },
+    {
+     "when": "겉은 괜찮은데 속이 걱정된다",
+     "go": "내부 상태를 전수로 본다",
+     "cases": [
+      "thermal"
+     ]
+    }
+   ],
+   "test": {
+    "id": "recycle",
+    "action": "업체별 보정 방식을 같은 표로 비교한다",
+    "steps": [
+     "감지 신호, 바꾸는 조건, 보정 범위 제한, 이력 저장 여부를 질의 항목으로 정한다.",
+     "보유 사출기 업체와 후보 업체에 같은 질의서를 보낸다.",
+     "현재 쓰는 재생재의 로트별 점도·수분 편차를 정리한다."
+    ],
+    "pass": "보정 이력이 샷 단위로 남고 승인 조건 범위를 벗어나지 않게 제한할 수 있다.",
+    "effort": "질의서 1건, 재료 시험 성적 정리"
+   }
+  },
+  {
+   "id": "miss",
+   "group": "조립·검사",
+   "name": "체결·삽입 누락 방지",
+   "gist": "눈에 보이는 누락은 카메라로, 보이지 않는 누락은 힘 신호로 잡는다",
+   "q": "체결",
+   "ways": [
+    {
+     "when": "카메라로 볼 수 있는 부위다",
+     "go": "작업자 확인 뒤 다시 본다",
+     "cases": [
+      "recheck"
+     ]
+    },
+    {
+     "when": "가려져 있거나 끝까지 들어갔는지 모른다",
+     "go": "힘과 변위를 기록한다",
+     "cases": [
+      "press"
+     ]
+    }
+   ],
+   "test": {
+    "id": "recheck",
+    "action": "조립 공정 1곳에서 카메라 재확인을 병행한다",
+    "steps": [
+     "체결·삽입 누락이 있었던 공정 1곳을 고른다.",
+     "정상품과 일부러 누락시킨 시편을 섞어 카메라 판정을 먼저 확인한다.",
+     "양산에서는 기록만 하고, 작업자 판정과 다른 건을 2주간 모은다."
+    ],
+    "pass": "누락 시편을 모두 찾아내고, 정상품을 불량으로 보는 비율이 1% 이하다.",
+    "effort": "공정 1곳, 카메라 1대, 누락 시편 30개 이상, 2–3주"
+   }
+  },
+  {
+   "id": "feel",
+   "group": "조립·검사",
+   "name": "손 감각 조립 작업 자동화",
+   "gist": "로봇을 고르기 전에 그 작업에 필요한 힘부터 잰다",
+   "q": "삽입",
+   "ways": [
+    {
+     "when": "딱딱한 부품을 끼우거나 누른다",
+     "go": "힘을 느끼는 로봇을 본다",
+     "cases": [
+      "force",
+      "press"
+     ]
+    },
+    {
+     "when": "전선·원단처럼 모양이 변한다",
+     "go": "모양을 보고 집는 방식을 본다",
+     "cases": [
+      "harness",
+      "seat"
+     ]
+    }
+   ],
+   "test": {
+    "id": "force",
+    "action": "삽입 작업 1종의 힘과 변위를 잰다",
+    "steps": [
+     "커넥터 삽입이나 압입처럼 손 감각에 의존하는 작업 1종을 고른다.",
+     "양품과 불량의 삽입 힘–변위 곡선을 각각 20회 이상 기록한다.",
+     "측정한 힘 범위를 업체에 보내 가능한 기종과 분해능을 확인한다."
+    ],
+    "pass": "양품과 불량의 곡선이 구분되고, 업체가 그 범위의 성능을 서면으로 제시한다.",
+    "effort": "휴대용 힘 측정기, 작업 1종, 1주"
+   }
+  },
+  {
+   "id": "inspect",
+   "group": "조립·검사",
+   "name": "외관검사 자동화",
+   "gist": "검사 장비보다 불량 샘플이 충분한지가 먼저다",
+   "q": "검사",
+   "ways": [
+    {
+     "when": "신제품이라 불량 샘플이 없다",
+     "go": "합성 이미지나 양품만으로 시작한다",
+     "cases": [
+      "synth",
+      "fewshot"
+     ]
+    },
+    {
+     "when": "품번이 많아 매번 다시 학습시킨다",
+     "go": "미리 배운 모델을 비교한다",
+     "cases": [
+      "pretrain"
+     ]
+    }
+   ],
+   "test": {
+    "id": "synth",
+    "action": "불량 1종에서 실제 이미지 모델과 합성 추가 모델을 비교한다",
+    "steps": [
+     "샘플이 적은 외관 불량 1종을 고르고, 실제 불량 이미지 일부를 평가용으로 따로 둔다.",
+     "실제 이미지만 쓴 모델과 합성 이미지를 더한 모델을 각각 만든다.",
+     "따로 둔 실제 이미지로만 두 모델을 평가한다."
+    ],
+    "pass": "미검이 늘지 않으면서 과검률이 낮아진다.",
+    "effort": "기존 검사 이미지와 PC 1대, 2–3주. 양산 판정에는 쓰지 않음"
+   }
+  },
+  {
+   "id": "change",
+   "group": "운영",
+   "name": "금형 교체 시간 단축",
+   "gist": "운반·체결·승온·조건 안정화 중 어디가 가장 긴지 먼저 잰다",
+   "q": "금형 교환",
+   "ways": [
+    {
+     "when": "운반과 체결이 오래 걸린다",
+     "go": "교환 장치를 본다",
+     "cases": [
+      "qmc"
+     ]
+    },
+    {
+     "when": "교체 뒤 조건 잡기가 오래 걸린다",
+     "go": "교체 직후 변동을 보정한다",
+     "cases": [
+      "setup",
+      "flowloop"
+     ]
+    },
+    {
+     "when": "교체 횟수 자체가 많다",
+     "go": "교체 순서를 다시 짠다",
+     "cases": [
+      "plan"
+     ]
+    }
+   ],
+   "test": {
+    "id": "qmc",
+    "action": "금형 교체 1건을 영상으로 나눠 본다",
+    "steps": [
+     "교체 횟수가 많은 사출기 1대를 고른다.",
+     "운반, 체결, 배관 연결, 승온, 조건 안정화 시간을 나눠 잰다.",
+     "업체에 금형 중량과 결합 허용치를 문의한다."
+    ],
+    "pass": "운반과 체결이 전체 교체 시간의 절반을 넘는다.",
+    "effort": "사출기 1대, 교체 3회 관찰"
+   }
+  },
+  {
+   "id": "unman",
+   "group": "운영",
+   "name": "사출 후공정 무인화",
+   "gist": "로봇 수보다 공정 사이 재고와 불량 배출 방법을 먼저 정한다",
+   "q": "무인",
+   "ways": [
+    {
+     "when": "한 품목을 오래 많이 만든다",
+     "go": "후공정까지 한 셀로 묶는다",
+     "cases": [
+      "cell",
+      "regrind"
+     ]
+    },
+    {
+     "when": "품목이 자주 바뀌고 포장이 남는다",
+     "go": "시연으로 가르치는 로봇을 본다",
+     "cases": [
+      "packing"
+     ]
+    }
+   ],
+   "test": {
+    "id": "cell",
+    "action": "후보 라인 1곳의 순간 정지를 1주간 기록한다",
+    "steps": [
+     "사출 뒤에 게이트컷·검사·조립이 이어지는 라인 1곳을 고른다.",
+     "설비별 정지 횟수와 시간을 1주간 기록한다.",
+     "가장 긴 정지를 흡수하는 데 필요한 공정 사이 재고량을 계산한다."
+    ],
+    "pass": "필요한 재고량이 셀 안 공간에 들어가고, 불량품을 사람 없이 빼낼 수 있다.",
+    "effort": "라인 1곳, 1주 관찰"
+   }
+  },
+  {
+   "id": "stop",
+   "group": "운영",
+   "name": "설비 돌발 정지 저감",
+   "gist": "센서를 새로 달기 전에 이미 나오는 시간·온도 신호의 추세를 본다",
+   "q": "예지보전",
+   "ways": [
+    {
+     "when": "서기 전에 조금씩 느려진다",
+     "go": "동작 시간 추세를 본다",
+     "cases": [
+      "drift"
+     ]
+    },
+    {
+     "when": "설비는 많은데 볼 사람이 적다",
+     "go": "점검 순서를 정해 준다",
+     "cases": [
+      "oee"
+     ]
+    },
+    {
+     "when": "냉각이나 물 문제로 선다",
+     "go": "냉각수를 감시한다",
+     "cases": [
+      "cooling"
+     ]
+    }
+   ],
+   "test": {
+    "id": "cooling",
+    "action": "금형 1벌에서 2주간 냉각수를 기록한다",
+    "steps": [
+     "치수나 변형 불량이 반복되는 금형 1벌을 고른다.",
+     "회로 입·출구 온도, 유량, 압력을 샷 시각과 함께 2주간 기록한다.",
+     "같은 기간의 치수 측정값과 시간축을 맞춰 비교한다."
+    ],
+    "pass": "기록 누락 5% 미만이고, 치수가 벗어난 로트마다 당시 냉각 상태를 조회할 수 있다.",
+    "effort": "금형 1벌, 유량·온도·압력 센서와 기록기. 비용은 견적 필요"
+   }
+  },
+  {
+   "id": "power",
+   "group": "운영",
+   "name": "사출기 전력비 절감",
+   "gist": "개조와 교체를 비교하기 전에 우리 설비의 전력을 1주간 잰다",
+   "q": "전력",
+   "ways": [
+    {
+     "when": "본체는 쓸 만한 대형 유압기다",
+     "go": "펌프만 개조한다",
+     "cases": [
+      "servo"
+     ]
+    },
+    {
+     "when": "연식이 오래돼 교체를 검토한다",
+     "go": "같은 부품으로 비교 실측한다",
+     "cases": [
+      "newpress"
+     ]
+    }
+   ],
+   "test": {
+    "id": "servo",
+    "action": "대형 유압 사출기 1대의 전력을 1주간 잰다",
+    "steps": [
+     "가동 시간이 가장 긴 노후 유압기 1대를 고른다.",
+     "사이클 구간별(형폐, 사출, 보압, 냉각, 대기) 전력을 1주간 기록한다.",
+     "개조 업체에 실측 프로파일을 보내 절감 추정치와 견적을 받는다."
+    ],
+    "pass": "실측 기준 추정 절감액으로 계산한 회수 기간이 사내 투자 기준 안에 든다.",
+    "effort": "전력 계측기 1대, 1주. 설비 변경 없음"
+   }
+  },
+  {
+   "id": "teach",
+   "group": "운영",
+   "name": "로봇 티칭·시운전 단축",
+   "gist": "새 셀인지, 이미 있는 셀인지에 따라 방법이 다르다",
+   "q": "티칭",
+   "ways": [
+    {
+     "when": "새 셀의 시운전이 길다",
+     "go": "가상으로 먼저 돌린다",
+     "cases": [
+      "vc"
+     ]
+    },
+    {
+     "when": "있는 프로그램의 문제 해결이 길다",
+     "go": "프로그램을 AI로 분석한다",
+     "cases": [
+      "progai"
+     ]
+    },
+    {
+     "when": "품목마다 비전이나 동작을 다시 가르친다",
+     "go": "교시를 줄이는 방식을 본다",
+     "cases": [
+      "maskless",
+      "oneday"
+     ]
+    }
+   ],
+   "test": {
+    "id": "vc",
+    "action": "이미 끝난 셀 1곳을 가상으로 다시 돌려 본다",
+    "steps": [
+     "시운전 기록이 남아 있는 로봇 셀 1곳을 고른다.",
+     "현장에서 고친 문제를 가상 단계에서 찾을 수 있었는지 분류한다.",
+     "사이클 시간의 가상 결과와 실측을 비교한다."
+    ],
+    "pass": "현장 수정 항목의 절반 이상을 미리 찾을 수 있고, 사이클 오차가 5% 이내다.",
+    "effort": "기존 셀 1곳, 업체 시험 사용권"
+   }
+  },
+  {
+   "id": "mold",
+   "group": "운영",
+   "name": "시작 금형 납기 단축",
+   "gist": "전극·방전 일수가 긴 금형에서 효과가 난다",
+   "q": "납기",
+   "ways": [
+    {
+     "when": "깊은 리브 때문에 방전이 길다",
+     "go": "인서트만 적층으로 만든다",
+     "cases": [
+      "bridge",
+      "conformal"
+     ]
+    },
+    {
+     "when": "작은 부품의 견적·맞춤이 늦다",
+     "go": "절단 완료품을 주문한다",
+     "cases": [
+      "ejector"
+     ]
+    }
+   ],
+   "test": {
+    "id": "am",
+    "action": "지난 시작 금형 1건으로 납기를 다시 계산한다",
+    "steps": [
+     "깊은 리브 때문에 방전 가공이 길었던 금형 1건을 고른다.",
+     "전극 제작, 방전, 사상에 쓴 실제 일수를 뽑는다.",
+     "적층 업체에 같은 형상의 납기, 경도, 표면 거칠기를 문의한다."
+    ],
+    "pass": "실적 대비 납기가 20% 이상 줄고, 요구 경도와 표면 조건을 만족한다.",
+    "effort": "과거 금형 일정 1건, 업체 견적 1–2건"
+   }
+  }
+ ],
+ "cases": {
+  "conformal": {
+   "title": "적층 인서트 냉각회로",
+   "figure": "60초 → 40초",
+   "label": "냉각시간 (고객 1곳)",
+   "text": "금속 적층 인서트로 냉각회로를 부품 형상에 맞춰, 고객사 1곳이 냉각시간을 60초에서 40초로 줄이고 냉각 온도 편차를 86% 낮춤.",
+   "stage": "양산",
+   "limit": "공급사가 제시한 수치이며 제3자 검증 자료 없음. 미세 회로의 막힘과 인서트 수명 자료도 없음.",
+   "source": "PlasticsToday",
+   "date": "2026-09-14",
+   "url": "https://www.plasticstoday.com/injection-molding/advanced-3d-printing-revolutionizes-conformal-cooling-channels",
+   "wtt": "2026-09-16-production",
+   "checked": 1
+  },
+  "foam": {
+   "title": "미세발포 성형",
+   "figure": "36초 → 26초",
+   "label": "성형 사이클 (ABS 시편)",
+   "text": "ABS 시편을 미세발포로 성형해 중량을 약 7% 줄이고 사이클을 36초에서 26초로 단축함.",
+   "stage": "전시",
+   "limit": "시편 기준 수치. 외관을 보완하려고 금형을 가열하면 사이클이 다시 늘 수 있으나 해당 자료는 없음.",
+   "source": "PlasticsToday",
+   "date": "2026-12-10",
+   "url": "https://www.plasticstoday.com/injection-molding/foaming-momentum-builds-at-engel-foammelt-days",
+   "wtt": "2026-12-16-production",
+   "checked": 1
+  },
+  "pinless": {
+   "title": "밸브핀 없는 핫러너",
+   "figure": "최대 20%",
+   "label": "사이클 단축 (업체 발표)",
+   "text": "밸브핀을 없앤 핫러너의 적용 수지를 PMMA·ABS 등으로 넓힘. 사이클을 최대 20% 줄일 수 있다고 발표함.",
+   "stage": "양산",
+   "limit": "20%의 비교 조건과 PMMA 광학 품질 자료가 공개되지 않음.",
+   "source": "Plastics Technology",
+   "date": "2026-10-19",
+   "url": "https://www.ptonline.com/products/novel-hot-runner-broadens-material-options",
+   "wtt": "2026-10-21-production",
+   "checked": 1
+  },
+  "gloss": {
+   "title": "급속 가열·냉각 없는 고광택 소재",
+   "figure": "1공정",
+   "label": "무도장 고광택 성형 (내장 베젤)",
+   "text": "Ford Everest 내장 도어핸들 베젤을 고광택 PA로 성형해, 급속 가열·냉각 금형과 도장 없이 표준 사출 1공정으로 Class-A 외관을 얻음.",
+   "stage": "자료",
+   "limit": "금형온도, 사이클, 내스크래치 등급이 공개되지 않음.",
+   "source": "BASF 보도자료",
+   "date": "2026-11-05",
+   "url": "https://www.basf.com/us/en/media/news-releases/2026/11/P-US-26-41",
+   "wtt": "2026-11-11-production",
+   "checked": 1
+  },
+  "cooling": {
+   "title": "냉각수 집중 관리·상시 기록",
+   "figure": "1년 0건",
+   "label": "냉각 문제로 멈춘 라인 (공장 1곳)",
+   "text": "성형공장 냉각을 밀폐순환 집중냉각으로 바꾸고 상태를 감시한 뒤, 1년간 냉각 문제로 라인이 멈춘 적이 없음.",
+   "stage": "양산",
+   "limit": "일용품 용기 공장 1곳의 업체 공개 사례. 자동차 부품의 치수 개선 효과는 확인되지 않음.",
+   "source": "칸네츠 적용 사례(일본어)",
+   "date": "2026-11-09",
+   "url": "https://www.kannetsu.co.jp/results/asakura/",
+   "wtt": "2026-12-02-production",
+   "checked": 1
+  },
+  "flowloop": {
+   "title": "냉각 유량 자동 보정",
+   "figure": "±2 ℃",
+   "label": "금형온도 유지 범위 (업체 제시)",
+   "text": "사출기에 내장한 밸브가 공장 수압 변동을 보정해 금형온도를 ±2 ℃로 유지하고, 자동 배수로 금형 교체마다 10–15분을 줄인다고 제시함.",
+   "stage": "전시",
+   "limit": "±2 ℃를 어디서 쟀는지와 양산 적용 여부가 확인되지 않음.",
+   "source": "Plastech",
+   "date": "2026-08-31",
+   "url": "https://www.plastech.pl/en/news/fcs-to-show-smart-injection-molding-at-taipeiplas-2026-22670",
+   "wtt": "2026-09-02-production",
+   "checked": 1
+  },
+  "flowmeter": {
+   "title": "회로별 초음파 유량계",
+   "figure": "0.4–40 L/min",
+   "label": "회로당 측정 범위",
+   "text": "금형 냉각회로 4·6·8개의 유량을 초음파로 상시 재고, 잘못 연결된 배관도 찾아냄. OPC UA로 상위 시스템에 연결함.",
+   "stage": "자료",
+   "limit": "압력손실 실측치와 국내 공급·서비스 체계가 확인되지 않음.",
+   "source": "PlastXnow(독일어)",
+   "date": "2026-09-04",
+   "url": "https://www.plastxnow.de/hb-therm-flow-6-fakuma-2026-ultraschall-durchflussmessung-a-8224ef44f25cf24cf050f404f50fcc2a/",
+   "wtt": "2026-09-09-production",
+   "checked": 1
+  },
+  "cavity": {
+   "title": "캐비티 압력 감시",
+   "figure": "전 캐비티",
+   "label": "압력 감시 대상",
+   "text": "사출기 시연에서 전 캐비티 압력 감시와 시뮬레이션 기반 핫러너 밸런싱을 결합함.",
+   "stage": "전시",
+   "limit": "불량률 등 정량 효과가 공개되지 않음.",
+   "source": "FANUC Europe",
+   "date": "2026-10",
+   "url": "https://www.fanuc.eu/eu-en/campaign/fanuc-fakuma-2026",
+   "wtt": "2026-10-14-production",
+   "checked": 1
+  },
+  "weight": {
+   "title": "부품 중량 기준 자동 보정",
+   "figure": "매 사이클",
+   "label": "중량 계측 주기",
+   "text": "취출한 부품의 중량을 매 사이클 재서 보압 조건을 자동으로 바꾸는 제어를 공개함.",
+   "stage": "전시",
+   "limit": "저울 분해능, 적용 가능한 중량 범위, 양산 실적이 공개되지 않음.",
+   "source": "K-Zeitung(독일어)",
+   "date": "2026-09-08",
+   "url": "https://k-zeitung.de/spritzgiessmaschine-regelt-sich-selbst-uebers-bauteilgewicht",
+   "wtt": "2026-09-09-production",
+   "checked": 0
+  },
+  "pur": {
+   "title": "금형 안 폴리우레탄 코팅",
+   "figure": "최대 60%",
+   "label": "도장 대비 CO2 감축 (업체 주장)",
+   "text": "필름 성형, PP 사출, 폴리우레탄 주입을 한 설비에서 이어 처리해 도장을 대체함. BMW iX 그릴이 대형 외장 양산 사례로 제시됨.",
+   "stage": "양산",
+   "limit": "CO2 감축률의 비교 조건이 공개되지 않음. 투명 렌즈류의 내후·내열 자료 없음.",
+   "source": "PlasticsToday",
+   "date": "2026-07-09",
+   "url": "https://www.plasticstoday.com/injection-molding/engel-clearmelt-technology-eliminates-automotive-paint-lines-cuts-co-emissions-up-to-60-in-production",
+   "wtt": "2026-07-15-production",
+   "checked": 1
+  },
+  "film": {
+   "title": "재생재용 표면 필름 성형",
+   "figure": "코팅 생략",
+   "label": "별도 보호 코팅",
+   "text": "재생 PC/ABS 키 커버에 얇은 PET 필름을 남기는 방식으로 성형해 보호 코팅을 생략함.",
+   "stage": "전시",
+   "limit": "내후·내스크래치 양산 검증 자료와 고객 적용 여부가 확인되지 않음.",
+   "source": "ARBURG",
+   "date": "2026-09-17",
+   "url": "https://www.arburg.com/en/company/news-press/detail/fakuma-2026-allrounder-475-v/",
+   "wtt": "2026-09-23-production",
+   "checked": 1
+  },
+  "loop": {
+   "title": "외관 판정으로 조건 자동 변경",
+   "figure": "약 86대",
+   "label": "설치 대수 (대부분 계열 공장)",
+   "text": "취출 직후 매 샷을 검사하고 다음 샷 조건을 자동으로 조정하는 장치를 약 86대 배치했다고 밝힘.",
+   "stage": "양산",
+   "limit": "검출률이 공개되지 않음. 자동차 부품은 조건 자동 변경이 변경관리 대상이 될 수 있음.",
+   "source": "Plastics Machinery & Manufacturing",
+   "date": "2026-11-09",
+   "url": "https://www.plasticsmachinerymanufacturing.com/injection-molding/article/55413461/kreveras-ai-vision-system-enables-autonomous-injection-molding-quality-control",
+   "wtt": "2026-11-11-production",
+   "checked": 1
+  },
+  "vario": {
+   "title": "가변 금형온도로 투명 부품 응력 저감",
+   "figure": "미공개",
+   "label": "응력 저감 폭",
+   "text": "PC 투명 박스 성형에 가변 금형온도 제어를 적용해, 뿌연 현상과 광학 왜곡의 원인인 내부 응력을 낮춘다고 설명함.",
+   "stage": "전시",
+   "limit": "응력 개선 폭과 가열·냉각에 따른 사이클 증가가 공개되지 않음.",
+   "source": "Sumitomo (SHI) Demag 보도자료",
+   "date": "2026-08-04",
+   "url": "https://www.polymerupdate.com/PressRelease/Details/41447",
+   "wtt": "2026-08-10-production",
+   "checked": 1
+  },
+  "thick": {
+   "title": "두꺼운 투명 부품용 핫러너",
+   "figure": "최대 12 mm",
+   "label": "성형 가능한 살두께",
+   "text": "재생 PET 계열로 살두께 12 mm, 샷 중량 70 g까지 투명하게 성형하는 노즐을 공개함.",
+   "stage": "전시",
+   "limit": "화장품 용기 소재 기준이며 PC·PMMA 적용 자료가 없음.",
+   "source": "ETMM",
+   "date": "2026-08-06",
+   "url": "https://www.etmm-online.com/oerlikon-hrs-flow-stargate-hrs-fakuma-2026-a-fb922c623268c0889139647ff2495403/",
+   "wtt": "2026-08-10-production",
+   "checked": 1
+  },
+  "robomerge": {
+   "title": "휨을 보정하는 로봇 용착",
+   "figure": "최대 40%",
+   "label": "용착 에너지 절감 (업체 제시)",
+   "text": "고정식 프레스 대신 6축 로봇이 힘을 재며 용착해, 사출품의 휨과 치수 편차를 위치·각도로 보정함.",
+   "stage": "전시",
+   "limit": "보정 가능한 변형량과 용착 강도 재현성이 공개되지 않음.",
+   "source": "K-Zeitung(독일어)",
+   "date": "2026-10-09",
+   "url": "https://k-zeitung.de/kunststoffschweissen-wenn-der-roboter-selbst-fuegt",
+   "wtt": "2026-10-14-production",
+   "checked": 0
+  },
+  "laser": {
+   "title": "레이저 투과 PBT",
+   "figure": "약 2배",
+   "label": "일반 PBT 대비 레이저 투과율",
+   "text": "레이더 커버에 레이저 투과율이 약 2배인 검은색 PBT를 채택함. 용착이 전체 사이클을 결정하는 공정이 되지 않는다고 설명함.",
+   "stage": "자료",
+   "limit": "980 nm, 1 mm 시편 기준. 양산 시점과 적용 차종은 공개되지 않음.",
+   "source": "PlasticsToday",
+   "date": "2026-12-14",
+   "url": "https://www.plasticstoday.com/automotive-mobility/envalior-compounds-advance-hella-radomes",
+   "wtt": "2026-12-16-production",
+   "checked": 1
+  },
+  "recycle": {
+   "title": "재생재 편차 자동 보정",
+   "figure": "미공개",
+   "label": "보정 효과",
+   "text": "전동 사출기에서 재생재에 맞춰 성형조건을 자동 보정하는 기능을 실연한다고 안내함.",
+   "stage": "전시",
+   "limit": "어떤 신호로 무엇을 보정하는지, 효과가 얼마인지 공개되지 않음.",
+   "source": "시바우라기계(일본어)",
+   "date": "2026-12",
+   "url": "https://www.shibaura-machine.co.jp/jp/NEWS/event/20261201.html",
+   "wtt": "2026-12-02-production",
+   "checked": 1
+  },
+  "regrind": {
+   "title": "셀 안 분쇄·재투입",
+   "figure": "40%",
+   "label": "분쇄재 사용 비율",
+   "text": "취출로봇과 분쇄기를 묶은 셀에서 분쇄재를 40% 쓰면서 샷 간 재현성을 유지함. 작업자 1명이 사출기 2대를 운전함.",
+   "stage": "양산",
+   "limit": "골프 부품 기준. 치수 산포와 물성 자료가 공개되지 않음.",
+   "source": "Plastics Machinery & Manufacturing",
+   "date": "2026-09-29",
+   "url": "https://www.plasticsmachinerymanufacturing.com/injection-molding/article/55385373/golf-club-maker-ping-tees-up-success-with-automation",
+   "wtt": "2026-09-30-production",
+   "checked": 1
+  },
+  "thermal": {
+   "title": "열화상 전수 검사",
+   "figure": "전수",
+   "label": "검사 범위",
+   "text": "취출로봇에 단 적외선 카메라로 재생 PP 발포품을 모두 촬영하고, 기준 이미지와 다른 부품을 분리함.",
+   "stage": "전시",
+   "limit": "오검률과 사이클 영향이 공개되지 않음.",
+   "source": "Plastech",
+   "date": "2026-09-04",
+   "url": "https://www.plastech.pl/en/news/wittmann-to-show-pcr-planter-molding-at-fakuma-2026-22693",
+   "wtt": "2026-09-09-production",
+   "checked": 1
+  },
+  "recheck": {
+   "title": "작업자 확인 뒤 카메라 재확인",
+   "figure": "94곳",
+   "label": "카메라로 다시 보는 조립부",
+   "text": "울산 EV공장은 도어 안쪽 조립부 94곳을 작업자가 확인한 뒤 카메라로 다시 검사함.",
+   "stage": "양산",
+   "limit": "누락이 얼마나 줄었는지 공개되지 않음.",
+   "source": "머니투데이",
+   "date": "2026-12-04",
+   "url": "https://mt.co.kr/industry/2026/12/04/2026120318441945471",
+   "wtt": "2026-12-09-production",
+   "checked": 1
+  },
+  "press": {
+   "title": "압입 힘–변위 전수 기록",
+   "figure": "약 5초",
+   "label": "압입 사이클",
+   "text": "전동 압입기가 매 압입의 힘–변위 곡선을 기록하고, 기계 조정 없이 품종별 조건을 자동으로 바꿈.",
+   "stage": "양산",
+   "limit": "윤활 분배기 라인 사례이며 필자가 공급사 소속임. 불량 유출률은 공개되지 않음.",
+   "source": "ASSEMBLY",
+   "date": "2026-08-05",
+   "url": "https://www.assemblymag.com/articles/100292-servo-press-enables-high-mix-production",
+   "wtt": "2026-08-10-production",
+   "checked": 1
+  },
+  "force": {
+   "title": "힘센서를 내장한 로봇",
+   "figure": "3기종",
+   "label": "힘·토크 감지를 내장한 신형",
+   "text": "힘·토크 감지를 팔 안에 넣은 7세대 로봇을 공개함. 외부 센서 없이 삽입·압입 작업에 대응함.",
+   "stage": "자료",
+   "limit": "힘 분해능과 반복 정밀도가 공개되지 않음.",
+   "source": "Universal Robots",
+   "date": "2026-09-14",
+   "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-gen-7-new-platform-industrial-automation-physical-ai/",
+   "wtt": "2026-09-16-production",
+   "checked": 1
+  },
+  "harness": {
+   "title": "와이어하니스 집기 AI",
+   "figure": "실증",
+   "label": "현재 단계",
+   "text": "로봇이 와이어하니스의 상태를 인식해 집고 상자에 넣는 작업을 안정적으로 수행함을 확인함.",
+   "stage": "파일럿",
+   "limit": "성공률과 사이클이 공개되지 않음. 커넥터 체결이 아닌 수납 작업임.",
+   "source": "야스카와전기(일본어)",
+   "date": "2026-07-13",
+   "url": "https://www.yaskawa.co.jp/newsrelease/news/1645319",
+   "wtt": "2026-07-15-production",
+   "checked": 1
+  },
+  "seat": {
+   "title": "시트 커버 봉제 로봇",
+   "figure": "30%",
+   "label": "수작업 대비 생산량 증가 (업체 발표)",
+   "text": "촉각과 힘 제어를 쓰는 양팔 로봇을 자동차 시트 봉제 스테이션에 투입해 생산량이 수작업보다 30% 늘었다고 발표함.",
+   "stage": "양산",
+   "limit": "수율 100%는 표준 조건·검증 배치 기준. 사이클과 투입 대수는 공개되지 않음.",
+   "source": "Gasgoo",
+   "date": "2026-12-08",
+   "url": "https://autonews.gasgoo.com/articles/news/linkerbot-enters-auto-seat-production-boosting-single-station-output-30-over-manual-labor-2130298307012128768",
+   "wtt": "2026-12-09-production",
+   "checked": 1
+  },
+  "synth": {
+   "title": "합성 결함 이미지",
+   "figure": "3개월 → 2주",
+   "label": "신제품 검사 모델 개발 기간",
+   "text": "합성 결함 이미지로 신제품 검사 모델 개발 기간을 3개월에서 약 2주로 줄였다고 밝힘.",
+   "stage": "자료",
+   "limit": "시험 조건이 공개되지 않음. 투명·고광택 부품에서 통하는지 확인되지 않음.",
+   "source": "델타일렉트로닉스 보도자료",
+   "date": "2026-08-19",
+   "url": "http://www.prnewswire.com/news-releases/delta-showcases-embodied-ai-dual-arm-robot-platform-and-ai-enhanced-production-line-digital-twin-at-automation-taipei-2026-302855258.html",
+   "wtt": "2026-08-24-weekly",
+   "checked": 1
+  },
+  "fewshot": {
+   "title": "양품 이미지로 시작하는 검사 AI",
+   "figure": "20–30개",
+   "label": "학습을 시작할 수 있는 양품 수",
+   "text": "양품 20–30개로 학습을 시작하고 50 µm 크기의 이상까지 찾는 외관검사 장비를 공개함.",
+   "stage": "자료",
+   "limit": "검출률 99% 초과는 업체 수치. 투명·유광·흑색 부품 실적과 과검률이 공개되지 않음.",
+   "source": "Plastics Machinery & Manufacturing",
+   "date": "2026-08-27",
+   "url": "https://www.plasticsmachinerymanufacturing.com/product-innovations/product/55397885/cendiant-inspection-platform-now-easier-to-deploy",
+   "wtt": "2026-09-02-production",
+   "checked": 1
+  },
+  "pretrain": {
+   "title": "소재 외관을 미리 배운 검사 AI",
+   "figure": "최소 1주",
+   "label": "첫 모델 가동까지 걸리는 기간",
+   "text": "카메라가 이미 있는 라인은 최소 1주에 첫 모델을 돌릴 수 있다고 제시함. 자동차 프레스 7개 라인에서 검출 정확도 98%, 스크랩 25% 감소를 발표함.",
+   "stage": "양산",
+   "limit": "프레스 부품 수치이며 사출품 사례는 공개되지 않음.",
+   "source": "Tristar AI 보도자료",
+   "date": "2026-12-14",
+   "url": "https://www.prnewswire.com/news-releases/tristar-ai-unveils-factory-foundation-models-to-help-manufacturers-get-more-from-every-ton-of-steel-302966012.html",
+   "wtt": "2026-12-16-production",
+   "checked": 1
+  },
+  "qmc": {
+   "title": "티칭 없는 금형 교환 로봇",
+   "figure": "±0.5 mm",
+   "label": "도킹 정밀도 (업체 발표)",
+   "text": "카메라 2종으로 위치를 잡아 티칭 없이 ±0.5 mm로 설비에 도킹하는 금형 교환 로봇을 공개함.",
+   "stage": "전시",
+   "limit": "운반 가능한 금형 중량, 대응 톤수, 교환 시간이 확인되지 않음.",
+   "source": "니치에츠 보도자료(일본어)",
+   "date": "2026-10-28",
+   "url": "https://prtimes.com/main/html/rd/p/000000009.000157362.html",
+   "wtt": "2026-12-09-production",
+   "checked": 1
+  },
+  "setup": {
+   "title": "금형 교체 직후 자동 보정",
+   "figure": "수 분",
+   "label": "주력 사출기의 교체 시간",
+   "text": "GROHE 공장은 주력 사출기의 금형 교체를 수 분으로 줄였고, 교체 직후의 공정 변동은 자동 보정 기능이 흡수함.",
+   "stage": "양산",
+   "limit": "교체 시간의 측정 범위와 개선 전 수치가 공개되지 않음.",
+   "source": "KraussMaffei",
+   "date": "2026-11-18",
+   "url": "https://press.kraussmaffei.com/en/news/grohe-increasing-efficiency-with-socialproduction",
+   "wtt": "2026-11-25-production",
+   "checked": 1
+  },
+  "plan": {
+   "title": "금형 교체 일정 AI",
+   "figure": "3–4시간 → 수 분",
+   "label": "생산계획 수립 시간 (업체 설명)",
+   "text": "주문 입력부터 설비 배정, 금형 교체 일정, 작업지시까지 처리하는 사출 특화 AI가 전시됨.",
+   "stage": "전시",
+   "limit": "도입 기업 수와 측정 조건이 확인되지 않음.",
+   "source": "산업일보",
+   "date": "2026-12-04",
+   "url": "https://kidd.co.kr/news/248385",
+   "wtt": "2026-12-09-production",
+   "checked": 1
+  },
+  "cell": {
+   "title": "사출–인쇄–검사–조립 통합 셀",
+   "figure": "연 400만 개",
+   "label": "사출기 3대 라인의 최대 생산량",
+   "text": "사출기 3대에 인쇄·검사·조립을 이은 약 80 m² 라인을 월–금 24시간 대부분 자율 운전함. 공정 사이 재고가 순간 정지를 흡수함.",
+   "stage": "양산",
+   "limit": "단일 품목 대량 생산 사례. 설비종합효율과 불량률은 공개되지 않음.",
+   "source": "WITTMANN 고객지",
+   "date": "2026-12-15",
+   "url": "https://www.wittmann-group.com/sites/default/files/2026-12/innovations-26-04-en.pdf",
+   "wtt": "2026-12-16-production",
+   "checked": 1
+  },
+  "packing": {
+   "title": "말단 포장 로봇",
+   "figure": "206 / 207",
+   "label": "65분 포장 시험의 성공 개수",
+   "text": "자동차 사출부품 공장의 포장 시험에서 65분간 207개 중 206개를 처리함.",
+   "stage": "파일럿",
+   "limit": "업체도 99% 이상을 입증하려면 최소 300개 시험이 필요하다고 밝힘. 교대 단위 장기 자료 없음.",
+   "source": "Bleu Robotics 기술 노트",
+   "date": "2026-11-20",
+   "url": "https://bleu-robotics.com/blog/novares-packing-1-hour-trial",
+   "wtt": "2026-11-25-production",
+   "checked": 1
+  },
+  "drift": {
+   "title": "이형 시간 추세 감시",
+   "figure": "수 시간",
+   "label": "이상 추세가 이어진 시간",
+   "text": "이형 시간이 몇 시간에 걸쳐 늘어나는 추세를 감지해, 품질 문제가 나기 전에 선별 장치의 센서 고장을 찾아 수리함.",
+   "stage": "양산",
+   "limit": "감지 기준과 적용 대수, 전체 효과 수치가 공개되지 않음.",
+   "source": "KraussMaffei",
+   "date": "2026-11-18",
+   "url": "https://press.kraussmaffei.com/en/news/grohe-increasing-efficiency-with-socialproduction",
+   "wtt": "2026-11-25-production",
+   "checked": 1
+  },
+  "oee": {
+   "title": "AI가 정하는 점검 순서",
+   "figure": "91–92% → 95%",
+   "label": "설비종합효율",
+   "text": "사출기 180대를 공정 엔지니어 5명이 맡는 공장에서 AI 감시를 약 30대에 적용함. 공장 설비종합효율은 91–92%에서 95%로 올라 1년 넘게 유지됨.",
+   "stage": "양산",
+   "limit": "여러 솔루션을 함께 쓴 결과여서 AI 감시만의 효과로 볼 수 없음.",
+   "source": "PlasticsToday",
+   "date": "2026-11-13",
+   "url": "https://www.plasticstoday.com/injection-molding/engel-s-smart-software-helps-bic-stretch-thin-engineering-resources",
+   "wtt": "2026-11-25-production",
+   "checked": 1
+  },
+  "servo": {
+   "title": "유압 사출기 서보 펌프 개조",
+   "figure": "56.3%",
+   "label": "시간당 전력 감소 (실성형 1건)",
+   "text": "유압 사출기 펌프를 AC 서보로 개조해 시간당 전력이 67.85 kWh에서 29.65 kWh로 56.3% 줄어듦.",
+   "stage": "양산",
+   "limit": "850톤급 기종으로 PP 용기를 성형한 1건. 보압이 긴 두꺼운 부품은 절감률이 다를 수 있음.",
+   "source": "시바우라기계엔지니어링 자료(일본어)",
+   "date": "2026-11",
+   "url": "https://www.shibaura-machine.co.jp/documents/smeg/plastic/production/IPF/IPF2026.pdf",
+   "wtt": "2026-11-25-production",
+   "checked": 1
+  },
+  "newpress": {
+   "title": "신형 사출기 교체 비교 실측",
+   "figure": "82.3%",
+   "label": "구형 대비 전력 절감",
+   "text": "신형과 구형 사출기를 외부 계측기로 비교해 1,000개당 80.4 kWh, 82.3% 절감을 확인했다고 밝힘.",
+   "stage": "양산",
+   "limit": "구형기의 연식과 사양이 공개되지 않아 절감률을 그대로 적용할 수 없음.",
+   "source": "PlasticsIQ",
+   "date": "2026-08-21",
+   "url": "https://www.plasticsiq.com/use-the-data-work-smarter/",
+   "wtt": "2026-08-26-production",
+   "checked": 1
+  },
+  "vc": {
+   "title": "비전까지 포함한 가상 시운전",
+   "figure": "최대 80%",
+   "label": "시운전 시간 단축 (업체 제시)",
+   "text": "가상 제어기에 카메라·조명과 합성 데이터를 묶은 시운전 도구를 제공하며, 시운전 시간 최대 80% 단축을 제시함.",
+   "stage": "자료",
+   "limit": "80%의 기준과 산정 방법이 공개되지 않음.",
+   "source": "ABB 제품 페이지",
+   "date": "2026-10",
+   "url": "https://www.abb.com/global/en/areas/robotics/innovation/robotstudio-hyperreality",
+   "wtt": "2026-10-28-production",
+   "checked": 1
+  },
+  "progai": {
+   "title": "로봇 프로그램 분석 AI",
+   "figure": "21.5일 → 7.9일",
+   "label": "프로그래밍 문제 해결 기간",
+   "text": "AI가 기존 로봇 프로그램을 분석해 개선안을 내고 엔지니어가 검토하는 방식으로, 평균 업무 기간을 21.5일에서 7.9일로 줄임.",
+   "stage": "파일럿",
+   "limit": "대상 공정과 처리 건수가 공개되지 않음. 사이클 단축 수치가 아님.",
+   "source": "비즈니스플러스",
+   "date": "2026-11-01",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=119065",
+   "wtt": "2026-11-04-production",
+   "checked": 1
+  },
+  "maskless": {
+   "title": "비전 교시 없는 피킹",
+   "figure": "2027년 1월",
+   "label": "출하 시작 예정",
+   "text": "부품별 비전 교시 없이 집을 위치를 인식하며, 투명하거나 광택 있는 부품도 대상에 포함함.",
+   "stage": "자료",
+   "limit": "인식 정확도와 처리 시간이 공개되지 않음.",
+   "source": "FANUC(일본어)",
+   "date": "2026-10",
+   "url": "https://www.fanuc.co.jp/ja/product/new_product/2026/202610_robot_aimasterlessvision.html",
+   "wtt": "2026-11-04-production",
+   "checked": 1
+  },
+  "oneday": {
+   "title": "시연 학습형 하루 검증",
+   "figure": "1–2시간",
+   "label": "작업자 시연 수집 시간",
+   "text": "숙련자 시연을 1–2시간 모아 최대 20여 시간 학습시킨 뒤 로봇 적용 가능성을 검증하는 거점을 창원에 엶.",
+   "stage": "파일럿",
+   "limit": "성공률과 사이클이 공개되지 않음.",
+   "source": "서울경제",
+   "date": "2026-12-15",
+   "url": "https://m.sedaily.com/article/20127046",
+   "wtt": "2026-12-23-production",
+   "checked": 1
+  },
+  "bridge": {
+   "title": "적층 인서트 시작 금형",
+   "figure": "약 30%",
+   "label": "예상 납기 단축 (업체 추정)",
+   "text": "H13 적층 인서트를 표준 몰드베이스에 넣어 예상 금형 납기를 약 30% 줄임.",
+   "stage": "양산",
+   "limit": "당초 검토한 공법의 예상 납기와 비교한 추정치. 경면·광학 면 자료 없음.",
+   "source": "MoldMaking Technology",
+   "date": "2026-10-26",
+   "url": "https://www.moldmakingtechnology.com/articles/hybrid-ev-bridge-mold-cuts-estimated-lead-time-by-approximately-30",
+   "wtt": "2026-10-28-production",
+   "checked": 1
+  },
+  "ejector": {
+   "title": "절단 이젝터 온라인 주문",
+   "figure": "0/+0.02 mm",
+   "label": "길이 공차",
+   "text": "길이에 맞춰 자른 이젝터를 온라인에서 구성하면 가격, 납기, CAD가 바로 나옴.",
+   "stage": "자료",
+   "limit": "국내 이용 가능 여부와 실제 납기가 확인되지 않음.",
+   "source": "ETMM",
+   "date": "2026-07-23",
+   "url": "https://www.etmm-online.com/meusburger-launches-new-configurator-for-faster-ejector-selection-a-6934e7162e2fdaf2d26d82a10afb6daf/",
+   "wtt": "2026-07-29-production",
+   "checked": 1
+  }
+ }
+}
